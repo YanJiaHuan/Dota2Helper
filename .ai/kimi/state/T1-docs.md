@@ -1,0 +1,21 @@
+# T1-docs 状态
+
+- status: done
+- 任务：创建 `CLAUDE.md` 与 `PROJECT_PLAN.md`，不写任何代码
+- 已完成：
+  - 读完 `PROJECT_BRIEF.md`，确认仓库现状（`scripts/recent.py` 不存在，已写入 PROJECT_PLAN.md §1）
+  - `CLAUDE.md`：127 行，10 个小节齐全（定位 / 使用者档案 / 目录职责 / Hard Rules / 数据与解析约定 / 胜率曲线诚实性 / dashboard / AI 分析管线 / Kimi 协作 / 维护约定）
+  - `PROJECT_PLAN.md`：6 个部分齐全（现状快照 / V0.1 里程碑 M0-1~M0-4 / 风险 R1~R5 / V0.2+ 阶段 / 待确认问题清单 / 阶段状态表）
+  - 验证命令全部运行
+- 正在做：无
+- 下一步：交 Claude 审查
+- 改动的文件：`CLAUDE.md`（新建）、`PROJECT_PLAN.md`（新建）、`.ai/kimi/state/T1-docs.md`（本状态文件）
+- 验证结果：
+  - `wc -l`：CLAUDE.md 127 行（≤300），PROJECT_PLAN.md 67 行
+  - `grep "claude -p"`：唯一命中是 CLAUDE.md:114 的禁止性条款（「禁止假设存在 claude -p」），非错误陈述
+  - `grep "fetch("`：唯一命中是 CLAUDE.md:101 的禁止性条款（「不用 fetch」），非错误陈述
+  - `grep "recent.py"`：唯一命中是 PROJECT_PLAN.md:8 声明其**不存在**，方向正确
+  - `grep -c 181869781 CLAUDE.md` = 2
+  - `git status --short`：仅 `?? CLAUDE.md`、`?? PROJECT_PLAN.md` 为本任务新增；`?? .ai/`（本状态文件，任务 §9 要求）与 `?? PROJECT_BRIEF.md` 为任务开始前已存在的未跟踪项
+  - 两份文档的 API 事实（判定规则、字段清单、proxy 标注、data.js 方案、subagent 管线）均逐条抄自任务文件 §4，无新增编造字段
+- 阻塞：无

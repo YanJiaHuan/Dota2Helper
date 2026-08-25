@@ -1,0 +1,25 @@
+account_id: 181869781
+
+# 核心装追踪表。item key 用 OpenDota /constants/items 的 key（英文小写下划线）。
+# 这是起始值，不是权威，使用者跑几场后自行修正。
+# 2026-08-25 已逐个对照 .cache/constants_heroes.json / .cache/constants_items.json 校验，
+# 全部 hero_id 与 item key 真实存在。
+# 2026-08-25 (Z1): display 值已改为 data/lang/lexicon.json（Valve 官方 datafeed）的官方中文名，
+# 逐个 hero_id 与 lexicon 核对，全部一致（例如 hero 85 官方名是「不朽尸王」而不是旧表手写的
+# 「尸王」，hero 96 是「半人马战行者」）。
+#
+# NOTE（2026-08-25）：下面 core_items 里的清单是手写猜测，尚未用真实胜率数据验证过。
+# OpenDota /scenarios/itemTimings 显示不朽尸王（hero 85）出场率最高的装备是
+# arcane_boots、aghanims_shard、mekansm、guardian_greaves、blink 和 phase_boots——
+# 目前给不朽尸王列的三件里一件都不在其中。把这张表当占位符，等待使用者决定；
+# 在验证之前，不要把「漏了核心装」当成缺点来呈现。
+heroes:
+  axe:            {hero_id: 2,   display: 斧王,                 core_items: [phase_boots, blade_mail, blink]}
+  tidehunter:     {hero_id: 29,  display: 潮汐猎人,             core_items: [hood_of_defiance, blink, black_king_bar]}
+  undying:        {hero_id: 85,  display: 不朽尸王,             core_items: [helm_of_the_dominator, pipe, ultimate_scepter]}
+  mars:           {hero_id: 129, display: 玛尔斯,               core_items: [platemail, blink, black_king_bar]}
+  legion_commander: {hero_id: 104, display: 军团指挥官,         core_items: [phase_boots, blink, black_king_bar]}
+  broodmother:    {hero_id: 61,  display: 育母蜘蛛,             core_items: [phase_boots, hurricane_pike, radiance]}
+  lycan:          {hero_id: 77,  display: 狼人,                 core_items: [necronomicon, power_treads, ultimate_scepter]}
+  meepo:          {hero_id: 82,  display: 米波,                 core_items: [diffusal_blade, blink, monkey_king_bar]}
+  centaur:        {hero_id: 96,  display: 半人马战行者,         core_items: []}   # 待使用者补充

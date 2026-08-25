@@ -1,0 +1,113 @@
+{
+  "generated_at": "2026-08-25T15:48:28+08:00",
+  "heroes": [
+    {
+      "hero_id": 2,
+      "path": "data/baseline/meta/2.json",
+      "item_timing_items": 84,
+      "has_percentiles": true
+    },
+    {
+      "hero_id": 26,
+      "path": "data/baseline/meta/26.json",
+      "item_timing_items": 89,
+      "has_percentiles": true
+    },
+    {
+      "hero_id": 28,
+      "path": "data/baseline/meta/28.json",
+      "item_timing_items": 71,
+      "has_percentiles": true
+    },
+    {
+      "hero_id": 29,
+      "path": "data/baseline/meta/29.json",
+      "item_timing_items": 70,
+      "has_percentiles": true
+    },
+    {
+      "hero_id": 42,
+      "path": "data/baseline/meta/42.json",
+      "item_timing_items": 66,
+      "has_percentiles": true
+    },
+    {
+      "hero_id": 53,
+      "path": "data/baseline/meta/53.json",
+      "item_timing_items": 88,
+      "has_percentiles": true
+    },
+    {
+      "hero_id": 57,
+      "path": "data/baseline/meta/57.json",
+      "item_timing_items": 77,
+      "has_percentiles": true
+    },
+    {
+      "hero_id": 61,
+      "path": "data/baseline/meta/61.json",
+      "item_timing_items": 53,
+      "has_percentiles": true
+    },
+    {
+      "hero_id": 77,
+      "path": "data/baseline/meta/77.json",
+      "item_timing_items": 52,
+      "has_percentiles": true
+    },
+    {
+      "hero_id": 82,
+      "path": "data/baseline/meta/82.json",
+      "item_timing_items": 44,
+      "has_percentiles": true
+    },
+    {
+      "hero_id": 85,
+      "path": "data/baseline/meta/85.json",
+      "item_timing_items": 81,
+      "has_percentiles": true
+    },
+    {
+      "hero_id": 87,
+      "path": "data/baseline/meta/87.json",
+      "item_timing_items": 66,
+      "has_percentiles": true
+    },
+    {
+      "hero_id": 96,
+      "path": "data/baseline/meta/96.json",
+      "item_timing_items": 63,
+      "has_percentiles": true
+    },
+    {
+      "hero_id": 97,
+      "path": "data/baseline/meta/97.json",
+      "item_timing_items": 83,
+      "has_percentiles": true
+    },
+    {
+      "hero_id": 104,
+      "path": "data/baseline/meta/104.json",
+      "item_timing_items": 69,
+      "has_percentiles": true
+    },
+    {
+      "hero_id": 128,
+      "path": "data/baseline/meta/128.json",
+      "item_timing_items": 93,
+      "has_percentiles": true
+    },
+    {
+      "hero_id": 129,
+      "path": "data/baseline/meta/129.json",
+      "item_timing_items": 71,
+      "has_percentiles": true
+    },
+    {
+      "hero_id": 137,
+      "path": "data/baseline/meta/137.json",
+      "item_timing_items": 49,
+      "has_percentiles": true
+    }
+  ]
+}

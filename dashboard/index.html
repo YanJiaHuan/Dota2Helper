@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dota2Helper 看板</title>
+<style>
+  :root {
+    --bg: #0f1115;
+    --panel: #171a21;
+    --panel2: #1d212b;
+    --border: #2a2f3a;
+    --text: #c7cedb;
+    --muted: #8a93a5;
+    --accent: #e04b2a;
+    --teal: #4dd0c1;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, "PingFang SC", "Helvetica Neue", "Microsoft YaHei", sans-serif;
+    font-size: 14px; line-height: 1.6; overflow-x: hidden; }
+  a { color: var(--teal); }
+
+  /* 顶部固定条 */
+  #topbar { position: sticky; top: 0; z-index: 10; background: var(--panel);
+    border-bottom: 1px solid var(--border); padding: 8px 16px; }
+  #topbar .row1 { display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap; }
+  #topbar h1 { font-size: 16px; margin: 0; color: var(--accent); }
+  #topbar .meta { color: var(--muted); font-size: 12px; }
+  #patterns { margin-top: 6px; max-height: 72px; overflow-y: auto; font-size: 12px;
+    color: var(--muted); border-top: 1px dashed var(--border); padding-top: 4px; }
+  #patterns strong, #patterns b { color: var(--accent); }
+  #patterns h1, #patterns h2, #patterns h3 { font-size: 13px; margin: 4px 0; color: var(--text); }
+  #patterns table { font-size: 12px; }
+  #patterns .empty { color: var(--muted); }
+
+  /* Tab 切换 */
+  #tabs { display: flex; gap: 4px; padding: 10px 16px 0; }
+  #tabs button { background: var(--panel); color: var(--muted); border: 1px solid var(--border);
+    border-bottom: none; border-radius: 6px 6px 0 0; padding: 8px 22px; font-size: 14px; cursor: pointer; }
+  #tabs button.active { background: var(--panel2); color: var(--teal); font-weight: 600; }
+
+  main { padding: 16px; }
+  .view { display: none; }
+  .view.active { display: block; }
+
+  .card { background: var(--panel); border: 1px solid var(--border); border-radius: 8px;
+    padding: 14px 16px; margin-bottom: 16px; }
+  .card h2 { font-size: 15px; margin: 0 0 10px; color: var(--teal); }
+  .card h3 { font-size: 13px; margin: 12px 0 6px; color: var(--text); }
+
+  .table-wrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; }
+  th, td { border: 1px solid var(--border); padding: 5px 10px; text-align: left; white-space: nowrap; }
+  th { background: var(--panel2); color: var(--muted); font-weight: 600; }
+
+  .badge { display: inline-block; padding: 1px 8px; border-radius: 10px; font-size: 11px;
+    font-weight: 600; margin-left: 6px; vertical-align: middle; }
+  .badge-degraded { background: var(--accent); color: #fff; }
+  .badge-thin { background: transparent; border: 1px solid var(--accent); color: var(--accent); }
+  .win { color: var(--teal); font-weight: 600; }
+  .loss { color: var(--accent); font-weight: 600; }
+  .good { color: var(--teal); }
+  .bad { color: var(--accent); }
+  .muted { color: var(--muted); }
+
+  .chart-box { margin: 8px 0 4px; overflow-x: auto; }
+  .chart-box svg { display: block; max-width: 100%; height: auto; }
+  .legend { font-size: 12px; color: var(--muted); margin: 2px 0 8px; display: flex; flex-wrap: wrap; gap: 12px; }
+  .legend .swatch { display: inline-block; width: 14px; height: 3px; vertical-align: middle; margin-right: 4px; }
+  .insufficient { color: var(--muted); padding: 18px; text-align: center;
+    border: 1px dashed var(--border); border-radius: 6px; }
+
+  /* 英雄卡片 */
+  .hero-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 14px; }
+  .hero-card h2 { display: flex; align-items: center; justify-content: space-between; }
+  .hero-card .sub { color: var(--muted); font-size: 12px; font-weight: 400; }
+
+  /* 单场视图 */
+  #view-match .layout { display: grid; grid-template-columns: 300px 1fr; gap: 14px; align-items: start; }
+  @media (max-width: 860px) { #view-match .layout { grid-template-columns: 1fr; } }
+  .match-list { max-height: 78vh; overflow-y: auto; }
+  .match-item { padding: 8px 10px; border: 1px solid var(--border); border-radius: 6px;
+    margin-bottom: 6px; cursor: pointer; background: var(--panel); font-size: 13px; }
+  .match-item:hover { border-color: var(--teal); }
+  .match-item.sel { border-color: var(--teal); background: var(--panel2); }
+  .match-item .line2 { color: var(--muted); font-size: 12px; }
+
+  /* markdown 渲染 */
+  .md h1 { font-size: 17px; color: var(--teal); margin: 14px 0 8px; }
+  .md h2 { font-size: 15px; color: var(--teal); margin: 12px 0 6px; }
+  .md h3 { font-size: 14px; color: var(--text); margin: 10px 0 4px; }
+  .md p { margin: 6px 0; }
+  .md ul, .md ol { margin: 6px 0; padding-left: 22px; }
+  .md pre { background: #0b0d11; border: 1px solid var(--border); border-radius: 6px;
+    padding: 10px; overflow-x: auto; font-size: 12px; }
+  .md code { font-family: ui-monospace, Menlo, Consolas, monospace; }
+  .md strong { color: var(--text); }
+  .md details { border: 1px dashed var(--border); border-radius: 6px; padding: 4px 10px; margin-bottom: 8px; }
+  .md summary { cursor: pointer; color: var(--muted); font-size: 12px; }
+  .md blockquote { border-left: 3px solid var(--accent); margin: 8px 0; padding: 2px 12px; color: var(--muted); }
+</style>
+</head>
+<body>
+
+<header id="topbar">
+  <div class="row1">
+    <h1>Dota2Helper Dashboard</h1>
+    <span class="meta" id="summary-line"></span>
+  </div>
+  <div id="patterns"></div>
+</header>
+
+<nav id="tabs">
+  <button data-view="trend" class="active">趋势</button>
+  <button data-view="heroes">英雄</button>
+  <button data-view="match">单场</button>
+</nav>
+
+<main>
+  <section id="view-trend" class="view active">
+    <div class="card"><h2>GPM 百分位（OpenDota，同英雄）</h2>
+      <div class="legend">Y 轴：近期同英雄玩家中你超过的比例（%）</div>
+      <div id="chart-gpm-pct"></div></div>
+    <div class="card"><h2>KDA</h2>
+      <div class="legend">KDA = (击杀 + 助攻) / max(死亡, 1)</div>
+      <div id="chart-kda"></div></div>
+    <div class="card"><h2>经济曲线（团队经济差，正值 = 我方领先）</h2>
+      <div class="legend" id="chart-econ-legend"></div>
+      <div id="chart-econ"></div></div>
+  </section>
+
+  <section id="view-heroes" class="view">
+    <div class="hero-grid" id="hero-grid"></div>
+  </section>
+
+  <section id="view-match" class="view">
+    <div class="layout">
+      <div class="match-list" id="match-list"></div>
+      <div id="match-detail"><div class="card muted">从左侧列表选择一场比赛</div></div>
+    </div>
+  </section>
+</main>
+
+<script src="data.js"></script>
+<script>
+"use strict";
+var DATA = window.DOTA_DATA || {summary:{}, matches:[], heroes:[], patterns_md:""};
+
+/* ---------- 工具 ---------- */
+function esc(s) {
+  return String(s == null ? "" : s)
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+function fmt(v, digits) {
+  if (v == null) return "—";
+  if (typeof v !== "number") return esc(v);
+  if (Number.isInteger(v)) return String(v);
+  return v.toFixed(digits == null ? 1 : digits);
+}
+function fmtSigned(v, digits) {
+  if (v == null) return "—";
+  return (v >= 0 ? "+" : "") + fmt(v, digits);
+}
+function kdaOf(m) { return (m.kills + m.assists) / Math.max(m.deaths, 1); }
+
+/* ---------- 极简 markdown 渲染（先整体转义，再认语法；无第三方库） ---------- */
+function renderMarkdown(src) {
+  if (!src) return "";
+  var text = String(src).replace(/\r\n/g, "\n");
+  var fm = "";
+  // frontmatter 折叠
+  var m = text.match(/^---\n([\s\S]*?)\n---\n?/);
+  if (m) {
+    fm = "<details><summary>元数据</summary><pre>" + esc(m[1]) + "</pre></details>";
+    text = text.slice(m[0].length);
+  }
+  var lines = text.split("\n");
+  var out = [], i = 0;
+  function inline(s) { return esc(s).replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>"); }
+  while (i < lines.length) {
+    var line = lines[i];
+    if (/^```/.test(line)) {  // code block
+      var buf = [];
+      i++;
+      while (i < lines.length && !/^```/.test(lines[i])) { buf.push(lines[i]); i++; }
+      i++;
+      out.push("<pre><code>" + esc(buf.join("\n")) + "</code></pre>");
+      continue;
+    }
+    if (/^\s*\|.*\|\s*$/.test(line)) {  // table
+      var rows = [];
+      while (i < lines.length && /^\s*\|.*\|\s*$/.test(lines[i])) { rows.push(lines[i]); i++; }
+      var cells = rows.map(function (r) {
+        return r.trim().replace(/^\|/, "").replace(/\|$/, "").split("|").map(function (c) { return c.trim(); });
+      });
+      var html = "<div class=\"table-wrap\"><table>";
+      for (var r = 0; r < cells.length; r++) {
+        if (r === 1 && cells[r].every(function (c) { return /^:?-{2,}:?$/.test(c); })) continue;  // separator row
+        var tag = (r === 0) ? "th" : "td";
+        html += "<tr>" + cells[r].map(function (c) { return "<" + tag + ">" + inline(c) + "</" + tag + ">"; }).join("") + "</tr>";
+      }
+      out.push(html + "</table></div>");
+      continue;
+    }
+    var h = line.match(/^(#{1,3})\s+(.*)$/);
+    if (h) { out.push("<h" + h[1].length + ">" + inline(h[2]) + "</h" + h[1].length + ">"); i++; continue; }
+    if (/^>\s?/.test(line)) {  // blockquote
+      var qb = [];
+      while (i < lines.length && /^>\s?/.test(lines[i])) { qb.push(lines[i].replace(/^>\s?/, "")); i++; }
+      out.push("<blockquote>" + qb.map(inline).join("<br>") + "</blockquote>");
+      continue;
+    }
+    if (/^\s*-\s+/.test(line)) {  // unordered list
+      var ul = [];
+      while (i < lines.length && /^\s*-\s+/.test(lines[i])) { ul.push(lines[i].replace(/^\s*-\s+/, "")); i++; }
+      out.push("<ul>" + ul.map(function (x) { return "<li>" + inline(x) + "</li>"; }).join("") + "</ul>");
+      continue;
+    }
+    if (/^\s*\d+\.\s+/.test(line)) {  // ordered list
+      var ol = [];
+      while (i < lines.length && /^\s*\d+\.\s+/.test(lines[i])) { ol.push(lines[i].replace(/^\s*\d+\.\s+/, "")); i++; }
+      out.push("<ol>" + ol.map(function (x) { return "<li>" + inline(x) + "</li>"; }).join("") + "</ol>");
+      continue;
+    }
+    if (/^\s*$/.test(line)) { i++; continue; }
+    out.push("<p>" + inline(line) + "</p>");
+    i++;
+  }
+  return fm + out.join("\n");
+}
+
+/* ---------- 手写内联 SVG 折线图（零第三方依赖） ---------- */
+/* series: [{name, color, points:[{x,y}], dashed}]  x/y 都是数值，内部自己归一化 */
+function lineChart(series, opts) {
+  opts = opts || {};
+  var W = opts.width || 900, H = opts.height || 220;
+  var padL = 52, padR = 14, padT = 12, padB = 28;
+  var pts = [];
+  series.forEach(function (s) { pts = pts.concat(s.points); });
+  if (pts.length < 2) {
+    return '<div class="insufficient">' + esc(opts.empty || "样本不足 —— 至少需要 2 场比赛") + "</div>";
+  }
+  var xs = pts.map(function (p) { return p.x; }), ys = pts.map(function (p) { return p.y; });
+  var x0 = Math.min.apply(null, xs), x1 = Math.max.apply(null, xs);
+  var y0 = Math.min.apply(null, ys), y1 = Math.max.apply(null, ys);
+  if (opts.yMin !== undefined) y0 = Math.min(y0, opts.yMin);
+  if (opts.yMax !== undefined) y1 = Math.max(y1, opts.yMax);
+  if (x1 === x0) x1 = x0 + 1;
+  if (y1 === y0) { y1 = y0 + 1; y0 = y0 - 1; }
+  var pad = (y1 - y0) * 0.08; y0 -= pad; y1 += pad;
+  function X(v) { return padL + (v - x0) / (x1 - x0) * (W - padL - padR); }
+  function Y(v) { return padT + (1 - (v - y0) / (y1 - y0)) * (H - padT - padB); }
+
+  var g = '<svg viewBox="0 0 ' + W + " " + H + '" preserveAspectRatio="xMinYMid meet" role="img">';
+  // 横向网格 + y 轴刻度
+  for (var i = 0; i <= 4; i++) {
+    var yv = y0 + (y1 - y0) * i / 4, yy = Y(yv);
+    g += '<line x1="' + padL + '" y1="' + yy + '" x2="' + (W - padR) + '" y2="' + yy +
+         '" stroke="#2a2f3a" stroke-width="1"/>';
+    g += '<text x="' + (padL - 6) + '" y="' + (yy + 4) + '" fill="#8a93a5" font-size="11" text-anchor="end">' +
+         esc(opts.yFmt ? opts.yFmt(yv) : fmt(yv, 0)) + "</text>";
+  }
+  // y=0 基准线（经济差这类图需要）
+  if (y0 < 0 && y1 > 0) {
+    g += '<line x1="' + padL + '" y1="' + Y(0) + '" x2="' + (W - padR) + '" y2="' + Y(0) +
+         '" stroke="#8a93a5" stroke-width="1" stroke-dasharray="4 3"/>';
+  }
+  // x 轴刻度
+  var nTick = Math.min(8, Math.round(x1 - x0) || 1);
+  for (var t = 0; t <= nTick; t++) {
+    var xv = x0 + (x1 - x0) * t / nTick;
+    g += '<text x="' + X(xv) + '" y="' + (H - 8) + '" fill="#8a93a5" font-size="11" text-anchor="middle">' +
+         esc(opts.xFmt ? opts.xFmt(xv) : fmt(xv, 0)) + "</text>";
+  }
+  // 折线 + 数据点
+  series.forEach(function (s) {
+    if (!s.points.length) return;
+    var d = s.points.map(function (p) { return X(p.x) + "," + Y(p.y); }).join(" ");
+    g += '<polyline points="' + d + '" fill="none" stroke="' + s.color + '" stroke-width="2"' +
+         (s.dashed ? ' stroke-dasharray="5 4"' : "") + "/>";
+    s.points.forEach(function (p) {
+      g += '<circle cx="' + X(p.x) + '" cy="' + Y(p.y) + '" r="3" fill="' + s.color + '">' +
+           "<title>" + esc(p.label || (fmt(p.x, 0) + " → " + fmt(p.y, 2))) + "</title></circle>";
+    });
+  });
+  g += "</svg>";
+  return '<div class="chart-box">' + g + "</div>";
+}
+
+function legendOf(series) {
+  return series.map(function (s) {
+    return '<span><i class="swatch" style="background:' + s.color + '"></i>' + esc(s.name) + "</span>";
+  }).join("");
+}
+
+function degradedBadge(m) {
+  return m.data_quality === "unparsed_degraded"
+    ? '<span class="badge badge-degraded">未解析 · 降级数据</span>' : "";
+}
+
+/* ---------- 数据准备 ---------- */
+var D = window.DOTA_DATA || {matches: [], heroes: [], summary: {}, patterns_md: ""};
+var MATCHES = (D.matches || []).slice().sort(function (a, b) {
+  return String(a.date).localeCompare(String(b.date));   // ascending order, used by the trend chart
+});
+var MATCHES_DESC = MATCHES.slice().reverse();            // descending order, used by the match list
+var C_TEAL = "#4dd0c1", C_ACCENT = "#e04b2a", C_BLUE = "#6aa9ff";
+
+/* ---------- 顶部条 ---------- */
+function renderTop() {
+  var s = D.summary || {};
+  document.getElementById("summary-line").textContent =
+    "账号 " + (D.account_id || "-") +
+    " · 已抽取 " + (s.extracted || 0) + "/" + (s.total_matches || 0) +
+    " · 已解析 " + (s.parsed || 0) +
+    " · 基线样本 " + (s.sample_total || 0) + " 场，总胜率 " +
+    (s.overall_winrate != null ? (s.overall_winrate * 100).toFixed(1) + "%" : "—") +
+    " · 生成于 " + (D.generated_at || "-");
+  var el = document.getElementById("patterns");
+  if (D.patterns_md && D.patterns_md.trim()) {
+    el.innerHTML = '<div class="md">' + renderMarkdown(D.patterns_md) + "</div>";
+  } else {
+    el.innerHTML = '<div class="empty">尚无累积模式（需同英雄 ≥5 场或同分路 ≥10 场）</div>';
+  }
+}
+
+/* ---------- 视图 1：趋势 ---------- */
+function renderTrend() {
+  var idx = 0;
+  var gpmPts = [], kdaPts = [];
+  MATCHES.forEach(function (m) {
+    idx++;
+    var b = (m.benchmarks || {}).gold_per_min;
+    var lbl = m.date + " " + (m.hero_display || m.hero_name) + (m.win ? " 胜" : " 负");
+    if (b != null) gpmPts.push({x: idx, y: b * 100, label: lbl + " · GPM 百分位 " + (b * 100).toFixed(0) + "%"});
+    kdaPts.push({x: idx, y: kdaOf(m), label: lbl + " · KDA " + kdaOf(m).toFixed(2)});
+  });
+  var xFmt = function (v) {
+    var m = MATCHES[Math.round(v) - 1];
+    return m ? String(m.date).slice(2, 10) : "";   // YY-MM-DD; MM-DD alone would look out of order across a year boundary
+  };
+  document.getElementById("chart-gpm-pct").innerHTML =
+    lineChart([{name: "GPM 百分位", color: C_TEAL, points: gpmPts}],
+              {yMin: 0, yMax: 100, xFmt: xFmt, yFmt: function (v) { return v.toFixed(0) + "%"; }});
+  document.getElementById("chart-kda").innerHTML =
+    lineChart([{name: "KDA", color: C_BLUE, points: kdaPts}],
+              {yMin: 0, xFmt: xFmt, yFmt: function (v) { return v.toFixed(1); }});
+
+  // Economy curve: only parsed matches have gold_adv_at
+  var econ = MATCHES.filter(function (m) { return m.gold_adv_at; });
+  var palette = [C_TEAL, C_ACCENT, C_BLUE, "#f0c419", "#b07cff", "#7ad17a"];
+  var series = econ.map(function (m, i) {
+    var pts = Object.keys(m.gold_adv_at).map(function (k) { return {x: +k, y: m.gold_adv_at[k]}; })
+      .sort(function (a, b) { return a.x - b.x; });
+    pts.forEach(function (p) {
+      p.label = (m.hero_display || m.hero_name) + " " + m.date + " · 第" + p.x + "分钟 " +
+                fmtSigned(p.y, 0);
+    });
+    return {name: m.date.slice(2, 10) + " " + (m.hero_display || m.hero_name) + (m.win ? "（胜）" : "（负）"),
+            color: palette[i % palette.length], points: pts, dashed: !m.win};
+  });
+  document.getElementById("chart-econ-legend").innerHTML = series.length
+    ? legendOf(series) + '<span class="muted">虚线 = 输掉的比赛；Y 轴为团队经济差</span>'
+    : "";
+  document.getElementById("chart-econ").innerHTML = series.length
+    ? lineChart(series, {xFmt: function (v) { return v.toFixed(0) + "′"; },
+                         yFmt: function (v) { return (v / 1000).toFixed(1) + "k"; }})
+    : '<div class="insufficient">没有已解析的比赛 —— 无法绘制逐分钟经济曲线</div>';
+}
+
+/* ---------- 视图 2：英雄 ---------- */
+var HERO_METRICS = [
+  {key: "gold_per_min", label: "GPM", digits: 0, higherBetter: true},
+  {key: "xp_per_min", label: "XPM", digits: 0, higherBetter: true},
+  {key: "last_hits", label: "补刀", digits: 0, higherBetter: true},
+  {key: "deaths", label: "死亡", digits: 1, higherBetter: false},
+  {key: "kda_ratio", label: "KDA", digits: 2, higherBetter: true},
+  {key: "duration_min", label: "时长（分钟）", digits: 1, higherBetter: null}
+];
+
+function renderHeroes() {
+  var heroes = (D.heroes || []).slice().sort(function (a, b) { return b.games - a.games; });
+  var host = document.getElementById("hero-grid");
+  if (!heroes.length) { host.innerHTML = '<div class="insufficient">暂无英雄数据</div>'; return; }
+  host.innerHTML = heroes.map(function (h) {
+    var thin = h.split_note === "insufficient sample";
+    var rows = HERO_METRICS.map(function (mt) {
+      var all = (h.median || {})[mt.key];
+      var w = (h.wins_median || {})[mt.key];
+      var l = (h.losses_median || {})[mt.key];
+      var cls = "";
+      if (!thin && w != null && l != null && mt.higherBetter !== null) {
+        // win vs loss direction: intuitive direction marked teal, counter-intuitive marked orange (worth noting)
+        var better = mt.higherBetter ? w > l : w < l;
+        cls = better ? "good" : "bad";
+      }
+      return "<tr><td>" + mt.label + "</td><td>" + fmt(all, mt.digits) + "</td>" +
+             '<td class="' + cls + '">' + fmt(w, mt.digits) + "</td>" +
+             '<td class="' + cls + '">' + fmt(l, mt.digits) + "</td></tr>";
+    }).join("");
+    return '<div class="card hero-card"><h2><span>' + esc(h.hero_display || h.hero_name) +
+      (thin ? '<span class="badge badge-thin">样本不足，继续观察</span>' : "") + "</span>" +
+      '<span class="sub">' + h.games + " 场 · 胜率 " +
+      (h.winrate != null ? (h.winrate * 100).toFixed(0) + "%" : "—") + "</span></h2>" +
+      '<div class="table-wrap"><table><thead><tr><th>指标</th><th>全部中位数</th>' +
+      "<th>赢局中位数</th><th>输局中位数</th></tr></thead><tbody>" + rows +
+      "</tbody></table></div></div>";
+  }).join("");
+}
+
+/* ---------- 视图 3：单场 ---------- */
+var BASE_LABELS = {gold_per_min: "GPM", xp_per_min: "XPM", last_hits: "补刀",
+                   deaths: "死亡", kda_ratio: "KDA"};
+
+function itemTimeline(m) {
+  if (!m.major_items) {
+    return '<p class="muted">没有购买时间轴数据（本场未解析）—— 无法评估出装节奏。</p>';
+  }
+  if (!m.major_items.length) {
+    return '<p class="muted">本场没有购买单价 ≥1400 金的装备。</p>';
+  }
+  var prev = null;
+  var rows = m.major_items.map(function (it) {
+    var gap = prev == null ? null : it.time_min - prev;
+    prev = it.time_min;
+    var gapCls = (gap != null && gap >= 8) ? "bad" : "";
+    return "<tr><td>" + fmt(it.time_min, 1) + "′</td><td>" + esc(it.display || it.key) + "</td>" +
+           '<td class="' + gapCls + '">' + (gap == null ? "—" : "+" + gap.toFixed(1) + "′") + "</td></tr>";
+  }).join("");
+  var fm = m.first_major_item;
+  return '<p class="muted">' + esc(m.major_item_rule || "") +
+    "。只列单价 ≥1400 金的成型装。空档 ≥8 分钟标红 —— 8 分钟是本工具设定的启发式阈值，不是数据结论。首件大件：" +
+    (fm ? esc(fm.display || fm.key) + " @ " + fmt(fm.time_min, 1) + "′" : "无") + "</p>" +
+    '<div class="table-wrap"><table><thead><tr><th>时间</th><th>装备</th><th>距上件间隔</th></tr>' +
+    "</thead><tbody>" + rows + "</tbody></table></div>";
+}
+
+function itemTimingBaselineRows(b) {
+  if (!b.rows || !b.rows.length) return '<p class="muted">暂无装备数据。</p>';
+  var rows = b.rows.map(function (r) {
+    var myTiming = r.my_minute == null ? "未购买" : fmt(r.my_minute, 1) + "′";
+    var myBucket;
+    if (r.my_minute == null) {
+      myBucket = "—";
+    } else if (r.after_last_bucket) {
+      myBucket = "晚于最后一个公开桶（30 分钟）";
+    } else if (r.my_bucket_winrate == null) {
+      myBucket = "无数据";
+    } else {
+      myBucket = (r.my_bucket_winrate * 100).toFixed(1) + "% (n=" + r.my_bucket_games + ")" +
+                 (r.my_bucket_low_sample ? "（低样本）" : "");
+    }
+    var best = r.best_bucket_minute == null ? "无数据" :
+      r.best_bucket_minute + "′ " + (r.best_bucket_winrate * 100).toFixed(1) + "% (n=" + r.best_bucket_games + ")";
+    var delta = r.delta == null ? "—" : fmtSigned(r.delta * 100, 1) + "pp";
+    return "<tr><td>" + esc(r.display) + "</td><td>" + myTiming + "</td><td>" + myBucket +
+           "</td><td>" + best + "</td><td>" + delta + "</td></tr>";
+  }).join("");
+  return '<div class="table-wrap"><table><thead><tr><th>装备</th><th>我的时间</th>' +
+    "<th>我所在桶的胜率(n)</th><th>最佳桶（分钟：胜率, n）</th><th>差值</th></tr></thead><tbody>" +
+    rows + "</tbody></table></div>";
+}
+
+function itemTimingBaseline(m) {
+  var b = m.item_timing_baseline;
+  if (!b) return "";
+  if (!b.available) {
+    return '<p class="muted">' + esc(b.reason || "无公开基线") + "</p>";
+  }
+  return '<p class="muted">公开对局数据，跨所有分段。一个桶统计的是「在该时间窗口内首次拿到该装备」的对局，' +
+    "是直方图，不是「第 X 分钟前拥有」。流行度和相关性都不等于因果。</p>" + itemTimingBaselineRows(b);
+}
+
+function matchDetail(m) {
+  var h = "";
+  h += '<div class="card"><h2>' + esc(m.date) + " · " + esc(m.hero_display || m.hero_name) +
+       ' <span class="' + (m.win ? "win" : "loss") + '">' + (m.win ? "胜" : "负") + "</span> · " +
+       fmt(m.duration_min, 1) + " 分钟" + degradedBadge(m) + "</h2>";
+  if (m.data_quality === "unparsed_degraded") {
+    h += '<p class="bad">本场缺少时间轴数据，出装时间点 / 经济曲线 / 团战数据不可用。</p>';
+  }
+  h += '<div class="table-wrap"><table><thead><tr><th>击杀/死亡/助攻</th><th>GPM</th><th>XPM</th>' +
+       "<th>补刀</th><th>反补</th><th>净资产</th><th>英雄伤害</th><th>等级</th></tr></thead><tbody><tr>" +
+       "<td>" + m.kills + "/" + m.deaths + "/" + m.assists + "</td><td>" + m.gpm + "</td><td>" +
+       m.xpm + "</td><td>" + m.last_hits + "</td><td>" + m.denies + "</td><td>" +
+       m.net_worth + "</td><td>" + m.hero_damage + "</td><td>" + m.level +
+       "</td></tr></tbody></table></div>";
+
+  // Delta vs personal baseline
+  var bd = m.baseline_delta || {};
+  var brows = Object.keys(BASE_LABELS).map(function (k) {
+    var d = bd[k];
+    if (!d) return "<tr><td>" + BASE_LABELS[k] + '</td><td colspan="3" class="muted">基线不可用（样本不足）</td></tr>';
+    var cls = k === "deaths" ? (d.diff > 0 ? "bad" : "good") : (d.diff >= 0 ? "good" : "bad");
+    return "<tr><td>" + BASE_LABELS[k] + "</td><td>" + fmt(d.value, 2) + "</td><td>" +
+           fmt(d.base, 2) + '</td><td class="' + cls + '">' + fmtSigned(d.diff, 2) +
+           (d.pct != null ? " (" + fmtSigned(d.pct * 100, 1) + "%)" : "") + "</td></tr>";
+  }).join("");
+  h += "<h3>对比本人同英雄历史</h3>" +
+       '<div class="table-wrap"><table><thead><tr><th>指标</th><th>本场</th><th>我的中位数</th>' +
+       "<th>差值</th></tr></thead><tbody>" + brows + "</tbody></table></div>";
+
+  h += "<h3>大件时间轴</h3>" + itemTimeline(m);
+  h += "<h3>装备时间点 vs 公开胜率</h3>" + itemTimingBaseline(m);
+  h += "<h3>最终出装</h3><p>" +
+       ((m.final_items || []).map(function (x) { return esc(x.display || x.key); }).join(", ") || "—") +
+       "</p></div>";
+
+  // Gold diff + win-probability proxy curve
+  if (m.gold_adv_at || m.win_prob_curve) {
+    h += '<div class="card"><h2>比赛走势</h2>';
+    if (m.gold_adv_at) {
+      var gp = Object.keys(m.gold_adv_at).map(function (k) {
+        return {x: +k, y: m.gold_adv_at[k], label: "第" + k + "分钟 " + fmtSigned(m.gold_adv_at[k], 0)};
+      }).sort(function (a, b) { return a.x - b.x; });
+      h += '<div class="legend">' + legendOf([{name: "团队经济差（正值 = 我方领先）", color: C_TEAL}]) + "</div>" +
+           lineChart([{name: "经济差", color: C_TEAL, points: gp}],
+                     {height: 190, xFmt: function (v) { return v.toFixed(0) + "′"; },
+                      yFmt: function (v) { return (v / 1000).toFixed(1) + "k"; }});
+    }
+    if (m.win_prob_curve) {
+      var wp = m.win_prob_curve.map(function (p) {
+        return {x: p.minute, y: p.p * 100, label: "第" + p.minute + "分钟 p=" + p.p};
+      });
+      h += '<div class="legend">' + legendOf([{name: "胜率代理曲线", color: C_ACCENT}]) +
+           '<span class="bad">本地代理模型，不是 Valve 客户端里的胜率预测</span></div>' +
+           lineChart([{name: "代理胜率", color: C_ACCENT, points: wp}],
+                     {height: 190, yMin: 0, yMax: 100,
+                      xFmt: function (v) { return v.toFixed(0) + "′"; },
+                      yFmt: function (v) { return v.toFixed(0) + "%"; }});
+    }
+    h += "</div>";
+  }
+
+  h += '<div class="card"><h2>复盘（ledger）</h2>' +
+       (m.ledger_md ? '<div class="md">' + renderMarkdown(m.ledger_md) + "</div>"
+                    : '<p class="muted">尚未复盘。</p>') + "</div>";
+  return h;
+}
+
+function renderMatchView() {
+  var host = document.getElementById("match-list");
+  host.innerHTML = MATCHES_DESC.map(function (m) {
+    return '<div class="match-item" data-id="' + m.match_id + '">' +
+      "<div>" + esc(m.hero_display || m.hero_name) +
+      ' <span class="' + (m.win ? "win" : "loss") + '">' + (m.win ? "胜" : "负") + "</span>" +
+      degradedBadge(m) + "</div>" +
+      '<div class="line2">' + esc(m.date) + " · " + fmt(m.duration_min, 0) + "′ · " +
+      m.kills + "/" + m.deaths + "/" + m.assists + "</div></div>";
+  }).join("");
+  host.addEventListener("click", function (e) {
+    var it = e.target.closest(".match-item");
+    if (!it) return;
+    selectMatch(+it.getAttribute("data-id"));
+  });
+  if (MATCHES_DESC.length) selectMatch(MATCHES_DESC[0].match_id);
+}
+
+function selectMatch(id) {
+  var m = MATCHES.filter(function (x) { return x.match_id === id; })[0];
+  if (!m) return;
+  Array.prototype.forEach.call(document.querySelectorAll(".match-item"), function (el) {
+    el.classList.toggle("sel", +el.getAttribute("data-id") === id);
+  });
+  document.getElementById("match-detail").innerHTML = matchDetail(m);
+}
+
+/* ---------- tab 切换 ---------- */
+document.getElementById("tabs").addEventListener("click", function (e) {
+  var b = e.target.closest("button");
+  if (!b) return;
+  Array.prototype.forEach.call(document.querySelectorAll("#tabs button"), function (x) {
+    x.classList.toggle("active", x === b);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll(".view"), function (v) {
+    v.classList.toggle("active", v.id === "view-" + b.getAttribute("data-view"));
+  });
+});
+
+renderTop();
+renderTrend();
+renderHeroes();
+renderMatchView();
+</script>
+</body>
+</html>
