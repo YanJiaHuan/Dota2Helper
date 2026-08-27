@@ -1,0 +1,1798 @@
+{
+  "hero_id": 82,
+  "generated_at": "2026-08-25T15:47:45+08:00",
+  "sources": {
+    "benchmarks": "OpenDota GET /benchmarks?hero_id=82",
+    "item_timings": "OpenDota GET /scenarios/itemTimings?hero_id=82",
+    "lane_roles": "OpenDota GET /scenarios/laneRoles?hero_id=82",
+    "item_popularity": "OpenDota GET /heroes/82/itemPopularity"
+  },
+  "provenance_note": "Public ranked and unranked matches aggregated by OpenDota across all skill brackets. Not filtered to this player's bracket. Sample sizes travel with every number; a rate computed on fewer than 30 games is marked low_sample. The 30-game low_sample threshold is a tool convention, not a statistical result.",
+  "percentiles": {
+    "gold_per_min": {
+      "0.1": 267,
+      "0.2": 364,
+      "0.3": 442,
+      "0.4": 489,
+      "0.5": 567,
+      "0.6": 631,
+      "0.7": 692,
+      "0.8": 778,
+      "0.9": 840,
+      "0.95": 881,
+      "0.99": 937
+    },
+    "xp_per_min": {
+      "0.1": 263,
+      "0.2": 434,
+      "0.3": 526,
+      "0.4": 638,
+      "0.5": 716,
+      "0.6": 827,
+      "0.7": 909,
+      "0.8": 1017,
+      "0.9": 1138,
+      "0.95": 1246,
+      "0.99": 1454
+    },
+    "kills_per_min": {
+      "0.1": 0.036,
+      "0.2": 0.076,
+      "0.3": 0.109,
+      "0.4": 0.137,
+      "0.5": 0.189,
+      "0.6": 0.246,
+      "0.7": 0.301,
+      "0.8": 0.412,
+      "0.9": 0.508,
+      "0.95": 0.635,
+      "0.99": 1.1
+    },
+    "deaths_per_min": {
+      "0.1": 0.041,
+      "0.2": 0.083,
+      "0.3": 0.107,
+      "0.4": 0.138,
+      "0.5": 0.172,
+      "0.6": 0.208,
+      "0.7": 0.244,
+      "0.8": 0.296,
+      "0.9": 0.348,
+      "0.95": 0.407,
+      "0.99": 0.558
+    },
+    "assists_per_min": {
+      "0.1": 0.049,
+      "0.2": 0.09,
+      "0.3": 0.123,
+      "0.4": 0.15,
+      "0.5": 0.172,
+      "0.6": 0.203,
+      "0.7": 0.257,
+      "0.8": 0.302,
+      "0.9": 0.371,
+      "0.95": 0.407,
+      "0.99": 0.571
+    },
+    "last_hits_per_min": {
+      "0.1": 1.776,
+      "0.2": 4.079,
+      "0.3": 5.437,
+      "0.4": 6.872,
+      "0.5": 7.731,
+      "0.6": 8.384,
+      "0.7": 9.3,
+      "0.8": 10.077,
+      "0.9": 11.306,
+      "0.95": 12.041,
+      "0.99": 14.052
+    },
+    "denies_per_min": {
+      "0.1": 0,
+      "0.2": 0.036,
+      "0.3": 0.069,
+      "0.4": 0.116,
+      "0.5": 0.151,
+      "0.6": 0.194,
+      "0.7": 0.249,
+      "0.8": 0.328,
+      "0.9": 0.471,
+      "0.95": 0.526,
+      "0.99": 0.77
+    },
+    "hero_damage_per_min": {
+      "0.1": 122.49,
+      "0.2": 207.273,
+      "0.3": 289.579,
+      "0.4": 383.485,
+      "0.5": 476.888,
+      "0.6": 596.692,
+      "0.7": 708.618,
+      "0.8": 865.938,
+      "0.9": 1069.916,
+      "0.95": 1245.343,
+      "0.99": 1981.088
+    },
+    "hero_healing_per_min": {
+      "0.1": 0,
+      "0.2": 0,
+      "0.3": 0,
+      "0.4": 0,
+      "0.5": 0,
+      "0.6": 0,
+      "0.7": 0,
+      "0.8": 0,
+      "0.9": 0,
+      "0.95": 0,
+      "0.99": 34.112
+    },
+    "tower_damage": {
+      "0.1": 0,
+      "0.2": 160,
+      "0.3": 497,
+      "0.4": 1070,
+      "0.5": 2814,
+      "0.6": 7896,
+      "0.7": 11968,
+      "0.8": 15692,
+      "0.9": 19966,
+      "0.95": 22741,
+      "0.99": 25176
+    }
+  },
+  "item_timings": {
+    "blink": {
+      "item": "blink",
+      "total_games": 79,
+      "total_wins": 43,
+      "overall_winrate": 0.544,
+      "buckets": [
+        {
+          "minute": 7,
+          "games": 1,
+          "wins": 1,
+          "winrate": 1.0,
+          "low_sample": true
+        },
+        {
+          "minute": 10,
+          "games": 1,
+          "wins": 0,
+          "winrate": 0.0,
+          "low_sample": true
+        },
+        {
+          "minute": 12,
+          "games": 6,
+          "wins": 4,
+          "winrate": 0.667,
+          "low_sample": true
+        },
+        {
+          "minute": 15,
+          "games": 14,
+          "wins": 8,
+          "winrate": 0.571,
+          "low_sample": true
+        },
+        {
+          "minute": 20,
+          "games": 24,
+          "wins": 8,
+          "winrate": 0.333,
+          "low_sample": true
+        },
+        {
+          "minute": 25,
+          "games": 19,
+          "wins": 12,
+          "winrate": 0.632,
+          "low_sample": true
+        },
+        {
+          "minute": 30,
+          "games": 14,
+          "wins": 10,
+          "winrate": 0.714,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": null,
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "diffusal_blade": {
+      "item": "diffusal_blade",
+      "total_games": 39,
+      "total_wins": 23,
+      "overall_winrate": 0.59,
+      "buckets": [
+        {
+          "minute": 7,
+          "games": 2,
+          "wins": 2,
+          "winrate": 1.0,
+          "low_sample": true
+        },
+        {
+          "minute": 10,
+          "games": 2,
+          "wins": 1,
+          "winrate": 0.5,
+          "low_sample": true
+        },
+        {
+          "minute": 12,
+          "games": 11,
+          "wins": 8,
+          "winrate": 0.727,
+          "low_sample": true
+        },
+        {
+          "minute": 15,
+          "games": 11,
+          "wins": 5,
+          "winrate": 0.455,
+          "low_sample": true
+        },
+        {
+          "minute": 20,
+          "games": 6,
+          "wins": 4,
+          "winrate": 0.667,
+          "low_sample": true
+        },
+        {
+          "minute": 25,
+          "games": 5,
+          "wins": 2,
+          "winrate": 0.4,
+          "low_sample": true
+        },
+        {
+          "minute": 30,
+          "games": 2,
+          "wins": 1,
+          "winrate": 0.5,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": null,
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "dragon_lance": {
+      "item": "dragon_lance",
+      "total_games": 6,
+      "total_wins": 1,
+      "overall_winrate": 0.167,
+      "buckets": [
+        {
+          "minute": 7,
+          "games": 1,
+          "wins": 0,
+          "winrate": 0.0,
+          "low_sample": true
+        },
+        {
+          "minute": 10,
+          "games": 2,
+          "wins": 1,
+          "winrate": 0.5,
+          "low_sample": true
+        },
+        {
+          "minute": 15,
+          "games": 2,
+          "wins": 0,
+          "winrate": 0.0,
+          "low_sample": true
+        },
+        {
+          "minute": 30,
+          "games": 1,
+          "wins": 0,
+          "winrate": 0.0,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": null,
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "power_treads": {
+      "item": "power_treads",
+      "total_games": 141,
+      "total_wins": 62,
+      "overall_winrate": 0.44,
+      "buckets": [
+        {
+          "minute": 7,
+          "games": 121,
+          "wins": 56,
+          "winrate": 0.463,
+          "low_sample": false
+        },
+        {
+          "minute": 10,
+          "games": 16,
+          "wins": 6,
+          "winrate": 0.375,
+          "low_sample": true
+        },
+        {
+          "minute": 12,
+          "games": 2,
+          "wins": 0,
+          "winrate": 0.0,
+          "low_sample": true
+        },
+        {
+          "minute": 15,
+          "games": 2,
+          "wins": 0,
+          "winrate": 0.0,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": {
+        "minute": 7,
+        "winrate": 0.463,
+        "games": 121
+      },
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "sange": {
+      "item": "sange",
+      "total_games": 90,
+      "total_wins": 43,
+      "overall_winrate": 0.478,
+      "buckets": [
+        {
+          "minute": 7,
+          "games": 1,
+          "wins": 1,
+          "winrate": 1.0,
+          "low_sample": true
+        },
+        {
+          "minute": 12,
+          "games": 9,
+          "wins": 6,
+          "winrate": 0.667,
+          "low_sample": true
+        },
+        {
+          "minute": 15,
+          "games": 41,
+          "wins": 23,
+          "winrate": 0.561,
+          "low_sample": false
+        },
+        {
+          "minute": 20,
+          "games": 28,
+          "wins": 11,
+          "winrate": 0.393,
+          "low_sample": true
+        },
+        {
+          "minute": 25,
+          "games": 8,
+          "wins": 1,
+          "winrate": 0.125,
+          "low_sample": true
+        },
+        {
+          "minute": 30,
+          "games": 3,
+          "wins": 1,
+          "winrate": 0.333,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": {
+        "minute": 15,
+        "winrate": 0.561,
+        "games": 41
+      },
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "sange_and_yasha": {
+      "item": "sange_and_yasha",
+      "total_games": 90,
+      "total_wins": 43,
+      "overall_winrate": 0.478,
+      "buckets": [
+        {
+          "minute": 7,
+          "games": 1,
+          "wins": 1,
+          "winrate": 1.0,
+          "low_sample": true
+        },
+        {
+          "minute": 12,
+          "games": 6,
+          "wins": 3,
+          "winrate": 0.5,
+          "low_sample": true
+        },
+        {
+          "minute": 15,
+          "games": 40,
+          "wins": 23,
+          "winrate": 0.575,
+          "low_sample": false
+        },
+        {
+          "minute": 20,
+          "games": 31,
+          "wins": 13,
+          "winrate": 0.419,
+          "low_sample": false
+        },
+        {
+          "minute": 25,
+          "games": 9,
+          "wins": 2,
+          "winrate": 0.222,
+          "low_sample": true
+        },
+        {
+          "minute": 30,
+          "games": 3,
+          "wins": 1,
+          "winrate": 0.333,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": {
+        "minute": 15,
+        "winrate": 0.575,
+        "games": 40
+      },
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "spirit_vessel": {
+      "item": "spirit_vessel",
+      "total_games": 1,
+      "total_wins": 0,
+      "overall_winrate": 0.0,
+      "buckets": [
+        {
+          "minute": 7,
+          "games": 1,
+          "wins": 0,
+          "winrate": 0.0,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": null,
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "yasha": {
+      "item": "yasha",
+      "total_games": 105,
+      "total_wins": 47,
+      "overall_winrate": 0.448,
+      "buckets": [
+        {
+          "minute": 7,
+          "games": 1,
+          "wins": 1,
+          "winrate": 1.0,
+          "low_sample": true
+        },
+        {
+          "minute": 10,
+          "games": 40,
+          "wins": 22,
+          "winrate": 0.55,
+          "low_sample": false
+        },
+        {
+          "minute": 12,
+          "games": 36,
+          "wins": 18,
+          "winrate": 0.5,
+          "low_sample": false
+        },
+        {
+          "minute": 15,
+          "games": 13,
+          "wins": 2,
+          "winrate": 0.154,
+          "low_sample": true
+        },
+        {
+          "minute": 20,
+          "games": 8,
+          "wins": 2,
+          "winrate": 0.25,
+          "low_sample": true
+        },
+        {
+          "minute": 25,
+          "games": 6,
+          "wins": 2,
+          "winrate": 0.333,
+          "low_sample": true
+        },
+        {
+          "minute": 30,
+          "games": 1,
+          "wins": 0,
+          "winrate": 0.0,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": {
+        "minute": 10,
+        "winrate": 0.55,
+        "games": 40
+      },
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "aghanims_shard": {
+      "item": "aghanims_shard",
+      "total_games": 75,
+      "total_wins": 46,
+      "overall_winrate": 0.613,
+      "buckets": [
+        {
+          "minute": 10,
+          "games": 2,
+          "wins": 1,
+          "winrate": 0.5,
+          "low_sample": true
+        },
+        {
+          "minute": 12,
+          "games": 1,
+          "wins": 1,
+          "winrate": 1.0,
+          "low_sample": true
+        },
+        {
+          "minute": 20,
+          "games": 17,
+          "wins": 10,
+          "winrate": 0.588,
+          "low_sample": true
+        },
+        {
+          "minute": 25,
+          "games": 29,
+          "wins": 20,
+          "winrate": 0.69,
+          "low_sample": true
+        },
+        {
+          "minute": 30,
+          "games": 26,
+          "wins": 14,
+          "winrate": 0.538,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": null,
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "consecrated_wraps": {
+      "item": "consecrated_wraps",
+      "total_games": 8,
+      "total_wins": 6,
+      "overall_winrate": 0.75,
+      "buckets": [
+        {
+          "minute": 10,
+          "games": 1,
+          "wins": 1,
+          "winrate": 1.0,
+          "low_sample": true
+        },
+        {
+          "minute": 15,
+          "games": 2,
+          "wins": 2,
+          "winrate": 1.0,
+          "low_sample": true
+        },
+        {
+          "minute": 20,
+          "games": 4,
+          "wins": 2,
+          "winrate": 0.5,
+          "low_sample": true
+        },
+        {
+          "minute": 25,
+          "games": 1,
+          "wins": 1,
+          "winrate": 1.0,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": null,
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "mekansm": {
+      "item": "mekansm",
+      "total_games": 1,
+      "total_wins": 0,
+      "overall_winrate": 0.0,
+      "buckets": [
+        {
+          "minute": 10,
+          "games": 1,
+          "wins": 0,
+          "winrate": 0.0,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": null,
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "platemail": {
+      "item": "platemail",
+      "total_games": 1,
+      "total_wins": 0,
+      "overall_winrate": 0.0,
+      "buckets": [
+        {
+          "minute": 10,
+          "games": 1,
+          "wins": 0,
+          "winrate": 0.0,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": null,
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "ultimate_orb": {
+      "item": "ultimate_orb",
+      "total_games": 144,
+      "total_wins": 86,
+      "overall_winrate": 0.597,
+      "buckets": [
+        {
+          "minute": 10,
+          "games": 1,
+          "wins": 0,
+          "winrate": 0.0,
+          "low_sample": true
+        },
+        {
+          "minute": 12,
+          "games": 2,
+          "wins": 0,
+          "winrate": 0.0,
+          "low_sample": true
+        },
+        {
+          "minute": 15,
+          "games": 7,
+          "wins": 3,
+          "winrate": 0.429,
+          "low_sample": true
+        },
+        {
+          "minute": 20,
+          "games": 48,
+          "wins": 32,
+          "winrate": 0.667,
+          "low_sample": false
+        },
+        {
+          "minute": 25,
+          "games": 48,
+          "wins": 26,
+          "winrate": 0.542,
+          "low_sample": false
+        },
+        {
+          "minute": 30,
+          "games": 38,
+          "wins": 25,
+          "winrate": 0.658,
+          "low_sample": false
+        }
+      ],
+      "best_bucket": {
+        "minute": 20,
+        "winrate": 0.667,
+        "games": 48
+      },
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "ultimate_scepter": {
+      "item": "ultimate_scepter",
+      "total_games": 63,
+      "total_wins": 33,
+      "overall_winrate": 0.524,
+      "buckets": [
+        {
+          "minute": 10,
+          "games": 1,
+          "wins": 0,
+          "winrate": 0.0,
+          "low_sample": true
+        },
+        {
+          "minute": 12,
+          "games": 1,
+          "wins": 1,
+          "winrate": 1.0,
+          "low_sample": true
+        },
+        {
+          "minute": 15,
+          "games": 4,
+          "wins": 3,
+          "winrate": 0.75,
+          "low_sample": true
+        },
+        {
+          "minute": 20,
+          "games": 14,
+          "wins": 7,
+          "winrate": 0.5,
+          "low_sample": true
+        },
+        {
+          "minute": 25,
+          "games": 24,
+          "wins": 11,
+          "winrate": 0.458,
+          "low_sample": true
+        },
+        {
+          "minute": 30,
+          "games": 19,
+          "wins": 11,
+          "winrate": 0.579,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": null,
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "pipe": {
+      "item": "pipe",
+      "total_games": 3,
+      "total_wins": 0,
+      "overall_winrate": 0.0,
+      "buckets": [
+        {
+          "minute": 12,
+          "games": 1,
+          "wins": 0,
+          "winrate": 0.0,
+          "low_sample": true
+        },
+        {
+          "minute": 20,
+          "games": 1,
+          "wins": 0,
+          "winrate": 0.0,
+          "low_sample": true
+        },
+        {
+          "minute": 25,
+          "games": 1,
+          "wins": 0,
+          "winrate": 0.0,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": null,
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "ring_of_tarrasque": {
+      "item": "ring_of_tarrasque",
+      "total_games": 4,
+      "total_wins": 0,
+      "overall_winrate": 0.0,
+      "buckets": [
+        {
+          "minute": 12,
+          "games": 1,
+          "wins": 0,
+          "winrate": 0.0,
+          "low_sample": true
+        },
+        {
+          "minute": 20,
+          "games": 2,
+          "wins": 0,
+          "winrate": 0.0,
+          "low_sample": true
+        },
+        {
+          "minute": 25,
+          "games": 1,
+          "wins": 0,
+          "winrate": 0.0,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": null,
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "skadi": {
+      "item": "skadi",
+      "total_games": 58,
+      "total_wins": 35,
+      "overall_winrate": 0.603,
+      "buckets": [
+        {
+          "minute": 12,
+          "games": 1,
+          "wins": 0,
+          "winrate": 0.0,
+          "low_sample": true
+        },
+        {
+          "minute": 15,
+          "games": 1,
+          "wins": 0,
+          "winrate": 0.0,
+          "low_sample": true
+        },
+        {
+          "minute": 20,
+          "games": 15,
+          "wins": 10,
+          "winrate": 0.667,
+          "low_sample": true
+        },
+        {
+          "minute": 25,
+          "games": 21,
+          "wins": 13,
+          "winrate": 0.619,
+          "low_sample": true
+        },
+        {
+          "minute": 30,
+          "games": 20,
+          "wins": 12,
+          "winrate": 0.6,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": null,
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "disperser": {
+      "item": "disperser",
+      "total_games": 5,
+      "total_wins": 4,
+      "overall_winrate": 0.8,
+      "buckets": [
+        {
+          "minute": 15,
+          "games": 1,
+          "wins": 1,
+          "winrate": 1.0,
+          "low_sample": true
+        },
+        {
+          "minute": 25,
+          "games": 1,
+          "wins": 1,
+          "winrate": 1.0,
+          "low_sample": true
+        },
+        {
+          "minute": 30,
+          "games": 3,
+          "wins": 2,
+          "winrate": 0.667,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": null,
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "eagle": {
+      "item": "eagle",
+      "total_games": 19,
+      "total_wins": 15,
+      "overall_winrate": 0.789,
+      "buckets": [
+        {
+          "minute": 15,
+          "games": 1,
+          "wins": 1,
+          "winrate": 1.0,
+          "low_sample": true
+        },
+        {
+          "minute": 20,
+          "games": 6,
+          "wins": 5,
+          "winrate": 0.833,
+          "low_sample": true
+        },
+        {
+          "minute": 25,
+          "games": 4,
+          "wins": 4,
+          "winrate": 1.0,
+          "low_sample": true
+        },
+        {
+          "minute": 30,
+          "games": 8,
+          "wins": 5,
+          "winrate": 0.625,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": null,
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "hydras_breath": {
+      "item": "hydras_breath",
+      "total_games": 1,
+      "total_wins": 0,
+      "overall_winrate": 0.0,
+      "buckets": [
+        {
+          "minute": 15,
+          "games": 1,
+          "wins": 0,
+          "winrate": 0.0,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": null,
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "kaya": {
+      "item": "kaya",
+      "total_games": 1,
+      "total_wins": 1,
+      "overall_winrate": 1.0,
+      "buckets": [
+        {
+          "minute": 15,
+          "games": 1,
+          "wins": 1,
+          "winrate": 1.0,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": null,
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "mystic_staff": {
+      "item": "mystic_staff",
+      "total_games": 2,
+      "total_wins": 1,
+      "overall_winrate": 0.5,
+      "buckets": [
+        {
+          "minute": 15,
+          "games": 1,
+          "wins": 1,
+          "winrate": 1.0,
+          "low_sample": true
+        },
+        {
+          "minute": 25,
+          "games": 1,
+          "wins": 0,
+          "winrate": 0.0,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": null,
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "sheepstick": {
+      "item": "sheepstick",
+      "total_games": 1,
+      "total_wins": 1,
+      "overall_winrate": 1.0,
+      "buckets": [
+        {
+          "minute": 15,
+          "games": 1,
+          "wins": 1,
+          "winrate": 1.0,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": null,
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "shivas_guard": {
+      "item": "shivas_guard",
+      "total_games": 1,
+      "total_wins": 0,
+      "overall_winrate": 0.0,
+      "buckets": [
+        {
+          "minute": 15,
+          "games": 1,
+          "wins": 0,
+          "winrate": 0.0,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": null,
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "specialists_array": {
+      "item": "specialists_array",
+      "total_games": 1,
+      "total_wins": 0,
+      "overall_winrate": 0.0,
+      "buckets": [
+        {
+          "minute": 15,
+          "games": 1,
+          "wins": 0,
+          "winrate": 0.0,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": null,
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "tiara_of_selemene": {
+      "item": "tiara_of_selemene",
+      "total_games": 1,
+      "total_wins": 1,
+      "overall_winrate": 1.0,
+      "buckets": [
+        {
+          "minute": 15,
+          "games": 1,
+          "wins": 1,
+          "winrate": 1.0,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": null,
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "yasha_and_kaya": {
+      "item": "yasha_and_kaya",
+      "total_games": 1,
+      "total_wins": 1,
+      "overall_winrate": 1.0,
+      "buckets": [
+        {
+          "minute": 15,
+          "games": 1,
+          "wins": 1,
+          "winrate": 1.0,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": null,
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "butterfly": {
+      "item": "butterfly",
+      "total_games": 6,
+      "total_wins": 5,
+      "overall_winrate": 0.833,
+      "buckets": [
+        {
+          "minute": 20,
+          "games": 1,
+          "wins": 1,
+          "winrate": 1.0,
+          "low_sample": true
+        },
+        {
+          "minute": 25,
+          "games": 4,
+          "wins": 3,
+          "winrate": 0.75,
+          "low_sample": true
+        },
+        {
+          "minute": 30,
+          "games": 1,
+          "wins": 1,
+          "winrate": 1.0,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": null,
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "ethereal_blade": {
+      "item": "ethereal_blade",
+      "total_games": 1,
+      "total_wins": 1,
+      "overall_winrate": 1.0,
+      "buckets": [
+        {
+          "minute": 20,
+          "games": 1,
+          "wins": 1,
+          "winrate": 1.0,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": null,
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "ghost": {
+      "item": "ghost",
+      "total_games": 1,
+      "total_wins": 1,
+      "overall_winrate": 1.0,
+      "buckets": [
+        {
+          "minute": 20,
+          "games": 1,
+          "wins": 1,
+          "winrate": 1.0,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": null,
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "heart": {
+      "item": "heart",
+      "total_games": 1,
+      "total_wins": 0,
+      "overall_winrate": 0.0,
+      "buckets": [
+        {
+          "minute": 20,
+          "games": 1,
+          "wins": 0,
+          "winrate": 0.0,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": null,
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "invis_sword": {
+      "item": "invis_sword",
+      "total_games": 4,
+      "total_wins": 3,
+      "overall_winrate": 0.75,
+      "buckets": [
+        {
+          "minute": 20,
+          "games": 1,
+          "wins": 1,
+          "winrate": 1.0,
+          "low_sample": true
+        },
+        {
+          "minute": 25,
+          "games": 1,
+          "wins": 1,
+          "winrate": 1.0,
+          "low_sample": true
+        },
+        {
+          "minute": 30,
+          "games": 2,
+          "wins": 1,
+          "winrate": 0.5,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": null,
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "manta": {
+      "item": "manta",
+      "total_games": 2,
+      "total_wins": 1,
+      "overall_winrate": 0.5,
+      "buckets": [
+        {
+          "minute": 20,
+          "games": 2,
+          "wins": 1,
+          "winrate": 0.5,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": null,
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "radiance": {
+      "item": "radiance",
+      "total_games": 1,
+      "total_wins": 0,
+      "overall_winrate": 0.0,
+      "buckets": [
+        {
+          "minute": 20,
+          "games": 1,
+          "wins": 0,
+          "winrate": 0.0,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": null,
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "reaver": {
+      "item": "reaver",
+      "total_games": 1,
+      "total_wins": 0,
+      "overall_winrate": 0.0,
+      "buckets": [
+        {
+          "minute": 20,
+          "games": 1,
+          "wins": 0,
+          "winrate": 0.0,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": null,
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "relic": {
+      "item": "relic",
+      "total_games": 1,
+      "total_wins": 0,
+      "overall_winrate": 0.0,
+      "buckets": [
+        {
+          "minute": 20,
+          "games": 1,
+          "wins": 0,
+          "winrate": 0.0,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": null,
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "swift_blink": {
+      "item": "swift_blink",
+      "total_games": 3,
+      "total_wins": 3,
+      "overall_winrate": 1.0,
+      "buckets": [
+        {
+          "minute": 20,
+          "games": 2,
+          "wins": 2,
+          "winrate": 1.0,
+          "low_sample": true
+        },
+        {
+          "minute": 30,
+          "games": 1,
+          "wins": 1,
+          "winrate": 1.0,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": null,
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "travel_boots": {
+      "item": "travel_boots",
+      "total_games": 1,
+      "total_wins": 1,
+      "overall_winrate": 1.0,
+      "buckets": [
+        {
+          "minute": 20,
+          "games": 1,
+          "wins": 1,
+          "winrate": 1.0,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": null,
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "demon_edge": {
+      "item": "demon_edge",
+      "total_games": 3,
+      "total_wins": 2,
+      "overall_winrate": 0.667,
+      "buckets": [
+        {
+          "minute": 25,
+          "games": 2,
+          "wins": 2,
+          "winrate": 1.0,
+          "low_sample": true
+        },
+        {
+          "minute": 30,
+          "games": 1,
+          "wins": 0,
+          "winrate": 0.0,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": null,
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "oblivion_staff": {
+      "item": "oblivion_staff",
+      "total_games": 1,
+      "total_wins": 0,
+      "overall_winrate": 0.0,
+      "buckets": [
+        {
+          "minute": 25,
+          "games": 1,
+          "wins": 0,
+          "winrate": 0.0,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": null,
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "orchid": {
+      "item": "orchid",
+      "total_games": 1,
+      "total_wins": 0,
+      "overall_winrate": 0.0,
+      "buckets": [
+        {
+          "minute": 25,
+          "games": 1,
+          "wins": 0,
+          "winrate": 0.0,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": null,
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "silver_edge": {
+      "item": "silver_edge",
+      "total_games": 3,
+      "total_wins": 2,
+      "overall_winrate": 0.667,
+      "buckets": [
+        {
+          "minute": 25,
+          "games": 2,
+          "wins": 2,
+          "winrate": 1.0,
+          "low_sample": true
+        },
+        {
+          "minute": 30,
+          "games": 1,
+          "wins": 0,
+          "winrate": 0.0,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": null,
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "basher": {
+      "item": "basher",
+      "total_games": 1,
+      "total_wins": 1,
+      "overall_winrate": 1.0,
+      "buckets": [
+        {
+          "minute": 30,
+          "games": 1,
+          "wins": 1,
+          "winrate": 1.0,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": null,
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    },
+    "mithril_hammer": {
+      "item": "mithril_hammer",
+      "total_games": 1,
+      "total_wins": 1,
+      "overall_winrate": 1.0,
+      "buckets": [
+        {
+          "minute": 30,
+          "games": 1,
+          "wins": 1,
+          "winrate": 1.0,
+          "low_sample": true
+        }
+      ],
+      "best_bucket": null,
+      "note": "桶的分钟数 = 该装备**首次**到手的时间窗口（这是直方图，不是累计口径）。games 是「在这个窗口内首次拿到该装备」的对局数，winrate 是这批对局的胜率。"
+    }
+  },
+  "item_timings_top": [
+    "ultimate_orb",
+    "power_treads",
+    "yasha",
+    "sange",
+    "sange_and_yasha",
+    "blink",
+    "aghanims_shard",
+    "ultimate_scepter",
+    "skadi",
+    "diffusal_blade",
+    "eagle",
+    "consecrated_wraps",
+    "butterfly",
+    "dragon_lance",
+    "disperser"
+  ],
+  "lane_roles": {
+    "1": {
+      "lane_role": 1,
+      "lane_role_name": "safe_lane",
+      "buckets": [
+        {
+          "duration_bucket_min": 15,
+          "games": 7,
+          "wins": 1,
+          "winrate": 0.143,
+          "low_sample": true
+        },
+        {
+          "duration_bucket_min": 30,
+          "games": 25,
+          "wins": 12,
+          "winrate": 0.48,
+          "low_sample": true
+        },
+        {
+          "duration_bucket_min": 45,
+          "games": 24,
+          "wins": 9,
+          "winrate": 0.375,
+          "low_sample": true
+        },
+        {
+          "duration_bucket_min": 60,
+          "games": 5,
+          "wins": 2,
+          "winrate": 0.4,
+          "low_sample": true
+        }
+      ],
+      "total_games": 61
+    },
+    "2": {
+      "lane_role": 2,
+      "lane_role_name": "mid_lane",
+      "buckets": [
+        {
+          "duration_bucket_min": 15,
+          "games": 6,
+          "wins": 3,
+          "winrate": 0.5,
+          "low_sample": true
+        },
+        {
+          "duration_bucket_min": 30,
+          "games": 31,
+          "wins": 12,
+          "winrate": 0.387,
+          "low_sample": false
+        },
+        {
+          "duration_bucket_min": 45,
+          "games": 40,
+          "wins": 22,
+          "winrate": 0.55,
+          "low_sample": false
+        },
+        {
+          "duration_bucket_min": 60,
+          "games": 10,
+          "wins": 6,
+          "winrate": 0.6,
+          "low_sample": true
+        },
+        {
+          "duration_bucket_min": 90,
+          "games": 2,
+          "wins": 1,
+          "winrate": 0.5,
+          "low_sample": true
+        }
+      ],
+      "total_games": 89
+    },
+    "3": {
+      "lane_role": 3,
+      "lane_role_name": "off_lane",
+      "buckets": [
+        {
+          "duration_bucket_min": 15,
+          "games": 1,
+          "wins": 1,
+          "winrate": 1.0,
+          "low_sample": true
+        },
+        {
+          "duration_bucket_min": 30,
+          "games": 4,
+          "wins": 0,
+          "winrate": 0.0,
+          "low_sample": true
+        },
+        {
+          "duration_bucket_min": 45,
+          "games": 6,
+          "wins": 2,
+          "winrate": 0.333,
+          "low_sample": true
+        },
+        {
+          "duration_bucket_min": 60,
+          "games": 2,
+          "wins": 1,
+          "winrate": 0.5,
+          "low_sample": true
+        }
+      ],
+      "total_games": 13
+    }
+  },
+  "item_popularity": {
+    "start_game_items": [
+      {
+        "item_id": 16,
+        "key": "branches",
+        "count": 176
+      },
+      {
+        "item_id": 20,
+        "key": "circlet",
+        "count": 120
+      },
+      {
+        "item_id": 14,
+        "key": "slippers",
+        "count": 91
+      },
+      {
+        "item_id": 44,
+        "key": "tango",
+        "count": 63
+      },
+      {
+        "item_id": 42,
+        "key": "ward_observer",
+        "count": 61
+      },
+      {
+        "item_id": 11,
+        "key": "quelling_blade",
+        "count": 58
+      },
+      {
+        "item_id": 237,
+        "key": "faerie_fire",
+        "count": 38
+      },
+      {
+        "item_id": 36,
+        "key": "magic_wand",
+        "count": 4
+      },
+      {
+        "item_id": 1123,
+        "key": "blood_grenade",
+        "count": 3
+      },
+      {
+        "item_id": 34,
+        "key": "magic_stick",
+        "count": 2
+      },
+      {
+        "item_id": 75,
+        "key": "wraith_band",
+        "count": 2
+      },
+      {
+        "item_id": 13,
+        "key": "gauntlets",
+        "count": 1
+      }
+    ],
+    "early_game_items": [
+      {
+        "item_id": 75,
+        "key": "wraith_band",
+        "count": 124
+      },
+      {
+        "item_id": 29,
+        "key": "boots",
+        "count": 101
+      },
+      {
+        "item_id": 63,
+        "key": "power_treads",
+        "count": 100
+      },
+      {
+        "item_id": 22,
+        "key": "blade_of_alacrity",
+        "count": 91
+      },
+      {
+        "item_id": 170,
+        "key": "yasha",
+        "count": 38
+      },
+      {
+        "item_id": 174,
+        "key": "diffusal_blade",
+        "count": 10
+      },
+      {
+        "item_id": 21,
+        "key": "ogre_axe",
+        "count": 5
+      },
+      {
+        "item_id": 236,
+        "key": "dragon_lance",
+        "count": 3
+      },
+      {
+        "item_id": 1,
+        "key": "blink",
+        "count": 2
+      },
+      {
+        "item_id": 56,
+        "key": "ring_of_health",
+        "count": 2
+      },
+      {
+        "item_id": 57,
+        "key": "void_stone",
+        "count": 2
+      },
+      {
+        "item_id": 69,
+        "key": "pers",
+        "count": 2
+      }
+    ],
+    "mid_game_items": [
+      {
+        "item_id": 21,
+        "key": "ogre_axe",
+        "count": 134
+      },
+      {
+        "item_id": 22,
+        "key": "blade_of_alacrity",
+        "count": 90
+      },
+      {
+        "item_id": 154,
+        "key": "sange_and_yasha",
+        "count": 82
+      },
+      {
+        "item_id": 162,
+        "key": "sange",
+        "count": 82
+      },
+      {
+        "item_id": 23,
+        "key": "staff_of_wizardry",
+        "count": 59
+      },
+      {
+        "item_id": 170,
+        "key": "yasha",
+        "count": 50
+      },
+      {
+        "item_id": 60,
+        "key": "point_booster",
+        "count": 48
+      },
+      {
+        "item_id": 24,
+        "key": "ultimate_orb",
+        "count": 44
+      },
+      {
+        "item_id": 609,
+        "key": "aghanims_shard",
+        "count": 40
+      },
+      {
+        "item_id": 108,
+        "key": "ultimate_scepter",
+        "count": 38
+      },
+      {
+        "item_id": 1,
+        "key": "blink",
+        "count": 34
+      },
+      {
+        "item_id": 61,
+        "key": "vitality_booster",
+        "count": 27
+      }
+    ],
+    "late_game_items": [
+      {
+        "item_id": 24,
+        "key": "ultimate_orb",
+        "count": 46
+      },
+      {
+        "item_id": 52,
+        "key": "eagle",
+        "count": 34
+      },
+      {
+        "item_id": 108,
+        "key": "ultimate_scepter",
+        "count": 28
+      },
+      {
+        "item_id": 160,
+        "key": "skadi",
+        "count": 27
+      },
+      {
+        "item_id": 1,
+        "key": "blink",
+        "count": 24
+      },
+      {
+        "item_id": 139,
+        "key": "butterfly",
+        "count": 13
+      },
+      {
+        "item_id": 1097,
+        "key": "disperser",
+        "count": 11
+      },
+      {
+        "item_id": 271,
+        "key": "ultimate_scepter_2",
+        "count": 10
+      },
+      {
+        "item_id": 603,
+        "key": "swift_blink",
+        "count": 10
+      },
+      {
+        "item_id": 174,
+        "key": "diffusal_blade",
+        "count": 6
+      },
+      {
+        "item_id": 116,
+        "key": "black_king_bar",
+        "count": 5
+      },
+      {
+        "item_id": 51,
+        "key": "demon_edge",
+        "count": 4
+      }
+    ]
+  }
+}

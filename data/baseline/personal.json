@@ -1,0 +1,8522 @@
+{
+ "generated_at": "2026-08-25T15:50:50+08:00",
+ "source": "data/baseline/matches_index.json",
+ "sample_total": 199,
+ "overall": {
+  "games": 199,
+  "wins": 111,
+  "winrate": 0.558,
+  "gold_per_min": {
+   "n": 199,
+   "median": 472,
+   "p25": 381.0,
+   "p75": 538.0
+  },
+  "xp_per_min": {
+   "n": 199,
+   "median": 642,
+   "p25": 527.0,
+   "p75": 742.0
+  },
+  "last_hits": {
+   "n": 199,
+   "median": 169,
+   "p25": 101.0,
+   "p75": 226.0
+  },
+  "deaths": {
+   "n": 199,
+   "median": 7,
+   "p25": 4.0,
+   "p75": 10.0
+  },
+  "kda_ratio": {
+   "n": 199,
+   "median": 3.4,
+   "p25": 2.125,
+   "p75": 5.8
+  },
+  "duration_min": {
+   "n": 199,
+   "median": 40.0,
+   "p25": 33.267,
+   "p75": 44.867
+  },
+  "denies": {
+   "n": 199,
+   "median": 5,
+   "p25": 2.0,
+   "p75": 9.0
+  },
+  "kills": {
+   "n": 199,
+   "median": 6,
+   "p25": 4.0,
+   "p75": 10.0
+  },
+  "assists": {
+   "n": 199,
+   "median": 16,
+   "p25": 11.0,
+   "p75": 22.0
+  },
+  "hero_damage": {
+   "n": 199,
+   "median": 19711,
+   "p25": 15535.0,
+   "p75": 28350.0
+  },
+  "tower_damage": {
+   "n": 199,
+   "median": 1149,
+   "p25": 147.0,
+   "p75": 3242.0
+  },
+  "hero_healing": {
+   "n": 199,
+   "median": 125,
+   "p25": 0.0,
+   "p75": 1553.0
+  },
+  "level": {
+   "n": 199,
+   "median": 21,
+   "p25": 18.0,
+   "p75": 24.0
+  }
+ },
+ "by_hero": {
+  "101": {
+   "hero_id": 101,
+   "hero_name": "Skywrath Mage",
+   "games": 1,
+   "wins": 1,
+   "winrate": 1.0,
+   "all": {
+    "gold_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "wins_only": {
+    "gold_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "losses_only": {
+    "gold_per_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "split_note": "样本不足"
+  },
+  "104": {
+   "hero_id": 104,
+   "hero_name": "Legion Commander",
+   "games": 9,
+   "wins": 5,
+   "winrate": 0.556,
+   "all": {
+    "gold_per_min": {
+     "n": 9,
+     "median": 489,
+     "p25": 404.0,
+     "p75": 536.5
+    },
+    "xp_per_min": {
+     "n": 9,
+     "median": 699,
+     "p25": 591.5,
+     "p75": 802.0
+    },
+    "last_hits": {
+     "n": 9,
+     "median": 165,
+     "p25": 146.0,
+     "p75": 194.0
+    },
+    "deaths": {
+     "n": 9,
+     "median": 6,
+     "p25": 5.5,
+     "p75": 9.0
+    },
+    "kda_ratio": {
+     "n": 9,
+     "median": 3.833,
+     "p25": 2.125,
+     "p75": 5.917
+    },
+    "duration_min": {
+     "n": 9,
+     "median": 41.183,
+     "p25": 38.958,
+     "p75": 45.858
+    },
+    "denies": {
+     "n": 9,
+     "median": 10,
+     "p25": 4.0,
+     "p75": 13.5
+    },
+    "kills": {
+     "n": 9,
+     "median": 9,
+     "p25": 7.5,
+     "p75": 13.0
+    },
+    "assists": {
+     "n": 9,
+     "median": 13,
+     "p25": 10.5,
+     "p75": 20.5
+    },
+    "hero_damage": {
+     "n": 9,
+     "median": 28238,
+     "p25": 20903.0,
+     "p75": 41110.5
+    },
+    "tower_damage": {
+     "n": 9,
+     "median": 2597,
+     "p25": 128.5,
+     "p75": 4002.0
+    },
+    "hero_healing": {
+     "n": 9,
+     "median": 4269,
+     "p25": 1411.5,
+     "p75": 5648.5
+    },
+    "level": {
+     "n": 9,
+     "median": 23,
+     "p25": 21.0,
+     "p75": 23.5
+    }
+   },
+   "wins_only": {
+    "gold_per_min": {
+     "n": 5,
+     "median": 514,
+     "p25": 500.0,
+     "p75": 611.5
+    },
+    "xp_per_min": {
+     "n": 5,
+     "median": 719,
+     "p25": 695.0,
+     "p75": 1015.0
+    },
+    "last_hits": {
+     "n": 5,
+     "median": 152,
+     "p25": 146.0,
+     "p75": 264.0
+    },
+    "deaths": {
+     "n": 5,
+     "median": 6,
+     "p25": 4.5,
+     "p75": 8.0
+    },
+    "kda_ratio": {
+     "n": 5,
+     "median": 5.5,
+     "p25": 3.667,
+     "p75": 7.667
+    },
+    "duration_min": {
+     "n": 5,
+     "median": 41.183,
+     "p25": 39.058,
+     "p75": 49.767
+    },
+    "denies": {
+     "n": 5,
+     "median": 10,
+     "p25": 5.5,
+     "p75": 13.5
+    },
+    "kills": {
+     "n": 5,
+     "median": 10,
+     "p25": 9.0,
+     "p75": 19.0
+    },
+    "assists": {
+     "n": 5,
+     "median": 19,
+     "p25": 14.5,
+     "p75": 22.5
+    },
+    "hero_damage": {
+     "n": 5,
+     "median": 28350,
+     "p25": 25115.0,
+     "p75": 52438.5
+    },
+    "tower_damage": {
+     "n": 5,
+     "median": 3256,
+     "p25": 1559.5,
+     "p75": 8196.0
+    },
+    "hero_healing": {
+     "n": 5,
+     "median": 5230,
+     "p25": 3261.0,
+     "p75": 6775.0
+    },
+    "level": {
+     "n": 5,
+     "median": 23,
+     "p25": 22.5,
+     "p75": 26.5
+    }
+   },
+   "losses_only": {
+    "gold_per_min": {
+     "n": 4,
+     "median": 404.0,
+     "p25": 366.5,
+     "p75": 471.5
+    },
+    "xp_per_min": {
+     "n": 4,
+     "median": 594.5,
+     "p25": 407.5,
+     "p75": 706.5
+    },
+    "last_hits": {
+     "n": 4,
+     "median": 176.0,
+     "p25": 115.5,
+     "p75": 194.5
+    },
+    "deaths": {
+     "n": 4,
+     "median": 7.5,
+     "p25": 6.25,
+     "p75": 11.75
+    },
+    "kda_ratio": {
+     "n": 4,
+     "median": 2.161,
+     "p25": 1.245,
+     "p75": 3.518
+    },
+    "duration_min": {
+     "n": 4,
+     "median": 42.125,
+     "p25": 36.783,
+     "p75": 46.354
+    },
+    "denies": {
+     "n": 4,
+     "median": 9.0,
+     "p25": 1.5,
+     "p75": 15.0
+    },
+    "kills": {
+     "n": 4,
+     "median": 7.5,
+     "p25": 4.75,
+     "p75": 10.25
+    },
+    "assists": {
+     "n": 4,
+     "median": 10.5,
+     "p25": 7.0,
+     "p75": 11.75
+    },
+    "hero_damage": {
+     "n": 4,
+     "median": 21918.5,
+     "p25": 18927.5,
+     "p75": 36913.25
+    },
+    "tower_damage": {
+     "n": 4,
+     "median": 128.5,
+     "p25": 19.25,
+     "p75": 2859.0
+    },
+    "hero_healing": {
+     "n": 4,
+     "median": 1640.5,
+     "p25": 913.0,
+     "p75": 3703.0
+    },
+    "level": {
+     "n": 4,
+     "median": 21.0,
+     "p25": 16.25,
+     "p75": 22.75
+    }
+   },
+   "split_note": null
+  },
+  "105": {
+   "hero_id": 105,
+   "hero_name": "Techies",
+   "games": 1,
+   "wins": 1,
+   "winrate": 1.0,
+   "all": {
+    "gold_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "wins_only": {
+    "gold_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "losses_only": {
+    "gold_per_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "split_note": "样本不足"
+  },
+  "119": {
+   "hero_id": 119,
+   "hero_name": "Dark Willow",
+   "games": 2,
+   "wins": 1,
+   "winrate": 0.5,
+   "all": {
+    "gold_per_min": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "wins_only": {
+    "gold_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "losses_only": {
+    "gold_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "split_note": "样本不足"
+  },
+  "121": {
+   "hero_id": 121,
+   "hero_name": "Grimstroke",
+   "games": 1,
+   "wins": 1,
+   "winrate": 1.0,
+   "all": {
+    "gold_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "wins_only": {
+    "gold_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "losses_only": {
+    "gold_per_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "split_note": "样本不足"
+  },
+  "128": {
+   "hero_id": 128,
+   "hero_name": "Snapfire",
+   "games": 17,
+   "wins": 8,
+   "winrate": 0.471,
+   "all": {
+    "gold_per_min": {
+     "n": 17,
+     "median": 397,
+     "p25": 335.0,
+     "p75": 433.0
+    },
+    "xp_per_min": {
+     "n": 17,
+     "median": 533,
+     "p25": 462.0,
+     "p75": 659.0
+    },
+    "last_hits": {
+     "n": 17,
+     "median": 86,
+     "p25": 56.5,
+     "p75": 105.5
+    },
+    "deaths": {
+     "n": 17,
+     "median": 8,
+     "p25": 4.5,
+     "p75": 9.5
+    },
+    "kda_ratio": {
+     "n": 17,
+     "median": 3.75,
+     "p25": 2.652,
+     "p75": 7.2
+    },
+    "duration_min": {
+     "n": 17,
+     "median": 41.267,
+     "p25": 35.758,
+     "p75": 46.933
+    },
+    "denies": {
+     "n": 17,
+     "median": 2,
+     "p25": 1.0,
+     "p75": 4.0
+    },
+    "kills": {
+     "n": 17,
+     "median": 7,
+     "p25": 6.5,
+     "p75": 9.5
+    },
+    "assists": {
+     "n": 17,
+     "median": 18,
+     "p25": 16.0,
+     "p75": 24.5
+    },
+    "hero_damage": {
+     "n": 17,
+     "median": 19459,
+     "p25": 17246.0,
+     "p75": 30286.0
+    },
+    "tower_damage": {
+     "n": 17,
+     "median": 1010,
+     "p25": 564.5,
+     "p75": 2761.5
+    },
+    "hero_healing": {
+     "n": 17,
+     "median": 217,
+     "p25": 0.0,
+     "p75": 517.0
+    },
+    "level": {
+     "n": 17,
+     "median": 20,
+     "p25": 17.5,
+     "p75": 23.5
+    }
+   },
+   "wins_only": {
+    "gold_per_min": {
+     "n": 8,
+     "median": 426.0,
+     "p25": 402.0,
+     "p75": 462.25
+    },
+    "xp_per_min": {
+     "n": 8,
+     "median": 586.5,
+     "p25": 512.25,
+     "p75": 694.75
+    },
+    "last_hits": {
+     "n": 8,
+     "median": 80.0,
+     "p25": 48.25,
+     "p75": 110.5
+    },
+    "deaths": {
+     "n": 8,
+     "median": 4.5,
+     "p25": 3.0,
+     "p75": 8.75
+    },
+    "kda_ratio": {
+     "n": 8,
+     "median": 6.6,
+     "p25": 4.188,
+     "p75": 9.396
+    },
+    "duration_min": {
+     "n": 8,
+     "median": 37.6,
+     "p25": 33.588,
+     "p75": 41.004
+    },
+    "denies": {
+     "n": 8,
+     "median": 2.0,
+     "p25": 1.0,
+     "p75": 4.0
+    },
+    "kills": {
+     "n": 8,
+     "median": 8.5,
+     "p25": 7.25,
+     "p75": 12.0
+    },
+    "assists": {
+     "n": 8,
+     "median": 21.0,
+     "p25": 16.5,
+     "p75": 26.75
+    },
+    "hero_damage": {
+     "n": 8,
+     "median": 18244.5,
+     "p25": 16875.0,
+     "p75": 25615.25
+    },
+    "tower_damage": {
+     "n": 8,
+     "median": 2611.0,
+     "p25": 1493.25,
+     "p75": 3006.25
+    },
+    "hero_healing": {
+     "n": 8,
+     "median": 379.5,
+     "p25": 225.25,
+     "p75": 731.25
+    },
+    "level": {
+     "n": 8,
+     "median": 20.0,
+     "p25": 17.25,
+     "p75": 22.5
+    }
+   },
+   "losses_only": {
+    "gold_per_min": {
+     "n": 9,
+     "median": 340,
+     "p25": 323.5,
+     "p75": 393.5
+    },
+    "xp_per_min": {
+     "n": 9,
+     "median": 529,
+     "p25": 404.0,
+     "p75": 659.0
+    },
+    "last_hits": {
+     "n": 9,
+     "median": 87,
+     "p25": 62.0,
+     "p75": 105.5
+    },
+    "deaths": {
+     "n": 9,
+     "median": 8,
+     "p25": 7.0,
+     "p75": 10.0
+    },
+    "kda_ratio": {
+     "n": 9,
+     "median": 2.875,
+     "p25": 2.292,
+     "p75": 3.542
+    },
+    "duration_min": {
+     "n": 9,
+     "median": 44.283,
+     "p25": 39.425,
+     "p75": 50.442
+    },
+    "denies": {
+     "n": 9,
+     "median": 2,
+     "p25": 0.5,
+     "p75": 4.5
+    },
+    "kills": {
+     "n": 9,
+     "median": 7,
+     "p25": 6.0,
+     "p75": 7.5
+    },
+    "assists": {
+     "n": 9,
+     "median": 16,
+     "p25": 14.0,
+     "p75": 22.5
+    },
+    "hero_damage": {
+     "n": 9,
+     "median": 21383,
+     "p25": 18418.0,
+     "p75": 34483.0
+    },
+    "tower_damage": {
+     "n": 9,
+     "median": 687,
+     "p25": 289.5,
+     "p75": 1002.5
+    },
+    "hero_healing": {
+     "n": 9,
+     "median": 20,
+     "p25": 0.0,
+     "p75": 300.0
+    },
+    "level": {
+     "n": 9,
+     "median": 20,
+     "p25": 17.0,
+     "p75": 24.5
+    }
+   },
+   "split_note": null
+  },
+  "129": {
+   "hero_id": 129,
+   "hero_name": "Mars",
+   "games": 10,
+   "wins": 5,
+   "winrate": 0.5,
+   "all": {
+    "gold_per_min": {
+     "n": 10,
+     "median": 481.5,
+     "p25": 417.0,
+     "p75": 556.75
+    },
+    "xp_per_min": {
+     "n": 10,
+     "median": 680.5,
+     "p25": 529.25,
+     "p75": 741.5
+    },
+    "last_hits": {
+     "n": 10,
+     "median": 249.0,
+     "p25": 166.75,
+     "p75": 276.75
+    },
+    "deaths": {
+     "n": 10,
+     "median": 6.5,
+     "p25": 4.5,
+     "p75": 7.25
+    },
+    "kda_ratio": {
+     "n": 10,
+     "median": 3.933,
+     "p25": 2.738,
+     "p75": 4.99
+    },
+    "duration_min": {
+     "n": 10,
+     "median": 41.967,
+     "p25": 37.817,
+     "p75": 47.254
+    },
+    "denies": {
+     "n": 10,
+     "median": 8.0,
+     "p25": 6.0,
+     "p75": 9.25
+    },
+    "kills": {
+     "n": 10,
+     "median": 5.0,
+     "p25": 3.5,
+     "p75": 7.5
+    },
+    "assists": {
+     "n": 10,
+     "median": 14.5,
+     "p25": 11.25,
+     "p75": 22.75
+    },
+    "hero_damage": {
+     "n": 10,
+     "median": 19396.0,
+     "p25": 14439.25,
+     "p75": 28441.75
+    },
+    "tower_damage": {
+     "n": 10,
+     "median": 681.5,
+     "p25": 105.75,
+     "p75": 2201.75
+    },
+    "hero_healing": {
+     "n": 10,
+     "median": 1095.0,
+     "p25": 653.0,
+     "p75": 1527.0
+    },
+    "level": {
+     "n": 10,
+     "median": 22.5,
+     "p25": 19.5,
+     "p75": 24.0
+    }
+   },
+   "wins_only": {
+    "gold_per_min": {
+     "n": 5,
+     "median": 555,
+     "p25": 504.0,
+     "p75": 571.0
+    },
+    "xp_per_min": {
+     "n": 5,
+     "median": 703,
+     "p25": 532.0,
+     "p75": 914.0
+    },
+    "last_hits": {
+     "n": 5,
+     "median": 242,
+     "p25": 166.5,
+     "p75": 376.0
+    },
+    "deaths": {
+     "n": 5,
+     "median": 5,
+     "p25": 3.0,
+     "p75": 6.5
+    },
+    "kda_ratio": {
+     "n": 5,
+     "median": 4.875,
+     "p25": 4.4,
+     "p75": 8.0
+    },
+    "duration_min": {
+     "n": 5,
+     "median": 39.6,
+     "p25": 32.233,
+     "p75": 52.05
+    },
+    "denies": {
+     "n": 5,
+     "median": 9,
+     "p25": 7.5,
+     "p75": 14.5
+    },
+    "kills": {
+     "n": 5,
+     "median": 7,
+     "p25": 4.5,
+     "p75": 10.5
+    },
+    "assists": {
+     "n": 5,
+     "median": 14,
+     "p25": 10.5,
+     "p75": 29.5
+    },
+    "hero_damage": {
+     "n": 5,
+     "median": 19927,
+     "p25": 14373.5,
+     "p75": 37301.5
+    },
+    "tower_damage": {
+     "n": 5,
+     "median": 2073,
+     "p25": 1382.0,
+     "p75": 3180.0
+    },
+    "hero_healing": {
+     "n": 5,
+     "median": 1183,
+     "p25": 783.5,
+     "p75": 2003.5
+    },
+    "level": {
+     "n": 5,
+     "median": 23,
+     "p25": 17.5,
+     "p75": 26.5
+    }
+   },
+   "losses_only": {
+    "gold_per_min": {
+     "n": 5,
+     "median": 427,
+     "p25": 380.5,
+     "p75": 469.0
+    },
+    "xp_per_min": {
+     "n": 5,
+     "median": 680,
+     "p25": 521.5,
+     "p75": 683.0
+    },
+    "last_hits": {
+     "n": 5,
+     "median": 256,
+     "p25": 183.5,
+     "p75": 269.5
+    },
+    "deaths": {
+     "n": 5,
+     "median": 7,
+     "p25": 6.5,
+     "p75": 8.0
+    },
+    "kda_ratio": {
+     "n": 5,
+     "median": 2.889,
+     "p25": 1.714,
+     "p75": 3.476
+    },
+    "duration_min": {
+     "n": 5,
+     "median": 45.517,
+     "p25": 41.967,
+     "p75": 48.142
+    },
+    "denies": {
+     "n": 5,
+     "median": 7,
+     "p25": 5.0,
+     "p75": 8.0
+    },
+    "kills": {
+     "n": 5,
+     "median": 4,
+     "p25": 2.0,
+     "p75": 6.0
+    },
+    "assists": {
+     "n": 5,
+     "median": 15,
+     "p25": 10.0,
+     "p75": 20.0
+    },
+    "hero_damage": {
+     "n": 5,
+     "median": 17941,
+     "p25": 13244.5,
+     "p75": 29947.0
+    },
+    "tower_damage": {
+     "n": 5,
+     "median": 117,
+     "p25": 36.0,
+     "p75": 336.0
+    },
+    "hero_healing": {
+     "n": 5,
+     "median": 1007,
+     "p25": 596.5,
+     "p75": 1403.5
+    },
+    "level": {
+     "n": 5,
+     "median": 22,
+     "p25": 20.5,
+     "p75": 23.5
+    }
+   },
+   "split_note": null
+  },
+  "135": {
+   "hero_id": 135,
+   "hero_name": "Dawnbreaker",
+   "games": 3,
+   "wins": 1,
+   "winrate": 0.333,
+   "all": {
+    "gold_per_min": {
+     "n": 3,
+     "median": 490,
+     "p25": 445.0,
+     "p75": 630.0
+    },
+    "xp_per_min": {
+     "n": 3,
+     "median": 630,
+     "p25": 601.0,
+     "p75": 961.0
+    },
+    "last_hits": {
+     "n": 3,
+     "median": 296,
+     "p25": 278.0,
+     "p75": 314.0
+    },
+    "deaths": {
+     "n": 3,
+     "median": 5,
+     "p25": 4.0,
+     "p75": 9.0
+    },
+    "kda_ratio": {
+     "n": 3,
+     "median": 4.0,
+     "p25": 2.111,
+     "p75": 7.2
+    },
+    "duration_min": {
+     "n": 3,
+     "median": 42.783,
+     "p25": 42.15,
+     "p75": 46.6
+    },
+    "denies": {
+     "n": 3,
+     "median": 4,
+     "p25": 2.0,
+     "p75": 5.0
+    },
+    "kills": {
+     "n": 3,
+     "median": 10,
+     "p25": 5.0,
+     "p75": 11.0
+    },
+    "assists": {
+     "n": 3,
+     "median": 11,
+     "p25": 9.0,
+     "p75": 25.0
+    },
+    "hero_damage": {
+     "n": 3,
+     "median": 32219,
+     "p25": 26639.0,
+     "p75": 43731.0
+    },
+    "tower_damage": {
+     "n": 3,
+     "median": 147,
+     "p25": 0.0,
+     "p75": 702.0
+    },
+    "hero_healing": {
+     "n": 3,
+     "median": 5841,
+     "p25": 5677.0,
+     "p75": 10030.0
+    },
+    "level": {
+     "n": 3,
+     "median": 22,
+     "p25": 22.0,
+     "p75": 26.0
+    }
+   },
+   "wins_only": {
+    "gold_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "losses_only": {
+    "gold_per_min": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "split_note": "样本不足"
+  },
+  "137": {
+   "hero_id": 137,
+   "hero_name": "Primal Beast",
+   "games": 2,
+   "wins": 1,
+   "winrate": 0.5,
+   "all": {
+    "gold_per_min": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "wins_only": {
+    "gold_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "losses_only": {
+    "gold_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "split_note": "样本不足"
+  },
+  "14": {
+   "hero_id": 14,
+   "hero_name": "Pudge",
+   "games": 7,
+   "wins": 3,
+   "winrate": 0.429,
+   "all": {
+    "gold_per_min": {
+     "n": 7,
+     "median": 346,
+     "p25": 235.0,
+     "p75": 406.0
+    },
+    "xp_per_min": {
+     "n": 7,
+     "median": 441,
+     "p25": 337.0,
+     "p75": 465.0
+    },
+    "last_hits": {
+     "n": 7,
+     "median": 56,
+     "p25": 39.0,
+     "p75": 92.0
+    },
+    "deaths": {
+     "n": 7,
+     "median": 14,
+     "p25": 9.0,
+     "p75": 17.0
+    },
+    "kda_ratio": {
+     "n": 7,
+     "median": 1.4,
+     "p25": 0.5,
+     "p75": 2.118
+    },
+    "duration_min": {
+     "n": 7,
+     "median": 40.0,
+     "p25": 30.3,
+     "p75": 43.683
+    },
+    "denies": {
+     "n": 7,
+     "median": 2,
+     "p25": 1.0,
+     "p75": 4.0
+    },
+    "kills": {
+     "n": 7,
+     "median": 6,
+     "p25": 1.0,
+     "p75": 9.0
+    },
+    "assists": {
+     "n": 7,
+     "median": 12,
+     "p25": 6.0,
+     "p75": 15.0
+    },
+    "hero_damage": {
+     "n": 7,
+     "median": 13161,
+     "p25": 10847.0,
+     "p75": 19793.0
+    },
+    "tower_damage": {
+     "n": 7,
+     "median": 28,
+     "p25": 0.0,
+     "p75": 372.0
+    },
+    "hero_healing": {
+     "n": 7,
+     "median": 0,
+     "p25": 0.0,
+     "p75": 0.0
+    },
+    "level": {
+     "n": 7,
+     "median": 16,
+     "p25": 15.0,
+     "p75": 18.0
+    }
+   },
+   "wins_only": {
+    "gold_per_min": {
+     "n": 3,
+     "median": 383,
+     "p25": 346.0,
+     "p75": 428.0
+    },
+    "xp_per_min": {
+     "n": 3,
+     "median": 458,
+     "p25": 441.0,
+     "p75": 534.0
+    },
+    "last_hits": {
+     "n": 3,
+     "median": 89,
+     "p25": 55.0,
+     "p75": 92.0
+    },
+    "deaths": {
+     "n": 3,
+     "median": 15,
+     "p25": 7.0,
+     "p75": 17.0
+    },
+    "kda_ratio": {
+     "n": 3,
+     "median": 2.118,
+     "p25": 1.4,
+     "p75": 3.429
+    },
+    "duration_min": {
+     "n": 3,
+     "median": 42.25,
+     "p25": 28.683,
+     "p75": 43.683
+    },
+    "denies": {
+     "n": 3,
+     "median": 2,
+     "p25": 1.0,
+     "p75": 3.0
+    },
+    "kills": {
+     "n": 3,
+     "median": 9,
+     "p25": 6.0,
+     "p75": 10.0
+    },
+    "assists": {
+     "n": 3,
+     "median": 15,
+     "p25": 15.0,
+     "p75": 26.0
+    },
+    "hero_damage": {
+     "n": 3,
+     "median": 13161,
+     "p25": 10847.0,
+     "p75": 26748.0
+    },
+    "tower_damage": {
+     "n": 3,
+     "median": 372,
+     "p25": 154.0,
+     "p75": 848.0
+    },
+    "hero_healing": {
+     "n": 3,
+     "median": 0,
+     "p25": 0.0,
+     "p75": 0.0
+    },
+    "level": {
+     "n": 3,
+     "median": 18,
+     "p25": 15.0,
+     "p75": 20.0
+    }
+   },
+   "losses_only": {
+    "gold_per_min": {
+     "n": 4,
+     "median": 236.5,
+     "p25": 234.25,
+     "p75": 364.0
+    },
+    "xp_per_min": {
+     "n": 4,
+     "median": 358.0,
+     "p25": 304.75,
+     "p75": 443.5
+    },
+    "last_hits": {
+     "n": 4,
+     "median": 47.5,
+     "p25": 39.0,
+     "p75": 111.5
+    },
+    "deaths": {
+     "n": 4,
+     "median": 12.5,
+     "p25": 9.5,
+     "p75": 18.5
+    },
+    "kda_ratio": {
+     "n": 4,
+     "median": 0.841,
+     "p25": 0.339,
+     "p75": 1.462
+    },
+    "duration_min": {
+     "n": 4,
+     "median": 35.567,
+     "p25": 30.508,
+     "p75": 45.925
+    },
+    "denies": {
+     "n": 4,
+     "median": 2.5,
+     "p25": 0.25,
+     "p75": 15.25
+    },
+    "kills": {
+     "n": 4,
+     "median": 1.5,
+     "p25": 1.0,
+     "p75": 6.5
+    },
+    "assists": {
+     "n": 4,
+     "median": 7.5,
+     "p25": 3.0,
+     "p75": 11.25
+    },
+    "hero_damage": {
+     "n": 4,
+     "median": 15044.5,
+     "p25": 7726.25,
+     "p75": 19488.75
+    },
+    "tower_damage": {
+     "n": 4,
+     "median": 0.0,
+     "p25": 0.0,
+     "p75": 21.0
+    },
+    "hero_healing": {
+     "n": 4,
+     "median": 0.0,
+     "p25": 0.0,
+     "p75": 93.75
+    },
+    "level": {
+     "n": 4,
+     "median": 15.5,
+     "p25": 12.75,
+     "p75": 17.5
+    }
+   },
+   "split_note": null
+  },
+  "2": {
+   "hero_id": 2,
+   "hero_name": "Axe",
+   "games": 25,
+   "wins": 10,
+   "winrate": 0.4,
+   "all": {
+    "gold_per_min": {
+     "n": 25,
+     "median": 493,
+     "p25": 380.0,
+     "p75": 560.5
+    },
+    "xp_per_min": {
+     "n": 25,
+     "median": 675,
+     "p25": 557.5,
+     "p75": 858.5
+    },
+    "last_hits": {
+     "n": 25,
+     "median": 180,
+     "p25": 128.0,
+     "p75": 222.5
+    },
+    "deaths": {
+     "n": 25,
+     "median": 8,
+     "p25": 5.5,
+     "p75": 11.0
+    },
+    "kda_ratio": {
+     "n": 25,
+     "median": 3.0,
+     "p25": 1.71,
+     "p75": 4.987
+    },
+    "duration_min": {
+     "n": 25,
+     "median": 40.9,
+     "p25": 32.15,
+     "p75": 48.05
+    },
+    "denies": {
+     "n": 25,
+     "median": 6,
+     "p25": 3.0,
+     "p75": 7.0
+    },
+    "kills": {
+     "n": 25,
+     "median": 10,
+     "p25": 4.0,
+     "p75": 15.0
+    },
+    "assists": {
+     "n": 25,
+     "median": 13,
+     "p25": 9.0,
+     "p75": 19.0
+    },
+    "hero_damage": {
+     "n": 25,
+     "median": 24313,
+     "p25": 17667.5,
+     "p75": 42537.5
+    },
+    "tower_damage": {
+     "n": 25,
+     "median": 239,
+     "p25": 0.0,
+     "p75": 1881.5
+    },
+    "hero_healing": {
+     "n": 25,
+     "median": 0,
+     "p25": 0.0,
+     "p75": 0.0
+    },
+    "level": {
+     "n": 25,
+     "median": 22,
+     "p25": 18.0,
+     "p75": 26.0
+    }
+   },
+   "wins_only": {
+    "gold_per_min": {
+     "n": 10,
+     "median": 564.5,
+     "p25": 550.0,
+     "p75": 583.75
+    },
+    "xp_per_min": {
+     "n": 10,
+     "median": 865.0,
+     "p25": 706.25,
+     "p75": 962.75
+    },
+    "last_hits": {
+     "n": 10,
+     "median": 222.5,
+     "p25": 197.25,
+     "p75": 245.5
+    },
+    "deaths": {
+     "n": 10,
+     "median": 4.5,
+     "p25": 2.75,
+     "p75": 10.0
+    },
+    "kda_ratio": {
+     "n": 10,
+     "median": 5.914,
+     "p25": 3.525,
+     "p75": 11.083
+    },
+    "duration_min": {
+     "n": 10,
+     "median": 44.825,
+     "p25": 32.737,
+     "p75": 54.7
+    },
+    "denies": {
+     "n": 10,
+     "median": 6.0,
+     "p25": 5.0,
+     "p75": 7.5
+    },
+    "kills": {
+     "n": 10,
+     "median": 11.5,
+     "p25": 8.0,
+     "p75": 17.25
+    },
+    "assists": {
+     "n": 10,
+     "median": 18.0,
+     "p25": 13.5,
+     "p75": 24.0
+    },
+    "hero_damage": {
+     "n": 10,
+     "median": 32593.0,
+     "p25": 16764.25,
+     "p75": 54156.5
+    },
+    "tower_damage": {
+     "n": 10,
+     "median": 1938.5,
+     "p25": 1251.0,
+     "p75": 3219.25
+    },
+    "hero_healing": {
+     "n": 10,
+     "median": 0.0,
+     "p25": 0.0,
+     "p75": 0.0
+    },
+    "level": {
+     "n": 10,
+     "median": 26.0,
+     "p25": 20.25,
+     "p75": 28.25
+    }
+   },
+   "losses_only": {
+    "gold_per_min": {
+     "n": 15,
+     "median": 406,
+     "p25": 344.0,
+     "p75": 489.0
+    },
+    "xp_per_min": {
+     "n": 15,
+     "median": 601,
+     "p25": 493.0,
+     "p75": 717.0
+    },
+    "last_hits": {
+     "n": 15,
+     "median": 140,
+     "p25": 100.0,
+     "p75": 200.0
+    },
+    "deaths": {
+     "n": 15,
+     "median": 9,
+     "p25": 7.0,
+     "p75": 12.0
+    },
+    "kda_ratio": {
+     "n": 15,
+     "median": 1.75,
+     "p25": 1.417,
+     "p75": 3.25
+    },
+    "duration_min": {
+     "n": 15,
+     "median": 39.4,
+     "p25": 32.0,
+     "p75": 46.067
+    },
+    "denies": {
+     "n": 15,
+     "median": 5,
+     "p25": 3.0,
+     "p75": 6.0
+    },
+    "kills": {
+     "n": 15,
+     "median": 8,
+     "p25": 2.0,
+     "p75": 14.0
+    },
+    "assists": {
+     "n": 15,
+     "median": 12,
+     "p25": 7.0,
+     "p75": 13.0
+    },
+    "hero_damage": {
+     "n": 15,
+     "median": 21509,
+     "p25": 17826.0,
+     "p75": 29846.0
+    },
+    "tower_damage": {
+     "n": 15,
+     "median": 27,
+     "p25": 0.0,
+     "p75": 87.0
+    },
+    "hero_healing": {
+     "n": 15,
+     "median": 0,
+     "p25": 0.0,
+     "p75": 0.0
+    },
+    "level": {
+     "n": 15,
+     "median": 19,
+     "p25": 17.0,
+     "p75": 23.0
+    }
+   },
+   "split_note": null
+  },
+  "26": {
+   "hero_id": 26,
+   "hero_name": "Lion",
+   "games": 1,
+   "wins": 0,
+   "winrate": 0.0,
+   "all": {
+    "gold_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "wins_only": {
+    "gold_per_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "losses_only": {
+    "gold_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "split_note": "样本不足"
+  },
+  "27": {
+   "hero_id": 27,
+   "hero_name": "Shadow Shaman",
+   "games": 1,
+   "wins": 0,
+   "winrate": 0.0,
+   "all": {
+    "gold_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "wins_only": {
+    "gold_per_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "losses_only": {
+    "gold_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "split_note": "样本不足"
+  },
+  "28": {
+   "hero_id": 28,
+   "hero_name": "Slardar",
+   "games": 1,
+   "wins": 0,
+   "winrate": 0.0,
+   "all": {
+    "gold_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "wins_only": {
+    "gold_per_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "losses_only": {
+    "gold_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "split_note": "样本不足"
+  },
+  "29": {
+   "hero_id": 29,
+   "hero_name": "Tidehunter",
+   "games": 25,
+   "wins": 17,
+   "winrate": 0.68,
+   "all": {
+    "gold_per_min": {
+     "n": 25,
+     "median": 492,
+     "p25": 434.0,
+     "p75": 536.0
+    },
+    "xp_per_min": {
+     "n": 25,
+     "median": 635,
+     "p25": 524.0,
+     "p75": 745.0
+    },
+    "last_hits": {
+     "n": 25,
+     "median": 178,
+     "p25": 134.5,
+     "p75": 208.0
+    },
+    "deaths": {
+     "n": 25,
+     "median": 4,
+     "p25": 3.0,
+     "p75": 6.0
+    },
+    "kda_ratio": {
+     "n": 25,
+     "median": 5.143,
+     "p25": 3.25,
+     "p75": 8.708
+    },
+    "duration_min": {
+     "n": 25,
+     "median": 33.65,
+     "p25": 30.875,
+     "p75": 40.2
+    },
+    "denies": {
+     "n": 25,
+     "median": 4,
+     "p25": 3.0,
+     "p75": 6.5
+    },
+    "kills": {
+     "n": 25,
+     "median": 5,
+     "p25": 3.0,
+     "p75": 7.0
+    },
+    "assists": {
+     "n": 25,
+     "median": 17,
+     "p25": 9.0,
+     "p75": 23.0
+    },
+    "hero_damage": {
+     "n": 25,
+     "median": 18785,
+     "p25": 14676.0,
+     "p75": 21423.5
+    },
+    "tower_damage": {
+     "n": 25,
+     "median": 2401,
+     "p25": 558.0,
+     "p75": 3513.5
+    },
+    "hero_healing": {
+     "n": 25,
+     "median": 1690,
+     "p25": 62.5,
+     "p75": 2581.0
+    },
+    "level": {
+     "n": 25,
+     "median": 19,
+     "p25": 17.0,
+     "p75": 23.5
+    }
+   },
+   "wins_only": {
+    "gold_per_min": {
+     "n": 17,
+     "median": 509,
+     "p25": 479.0,
+     "p75": 543.5
+    },
+    "xp_per_min": {
+     "n": 17,
+     "median": 690,
+     "p25": 536.5,
+     "p75": 783.5
+    },
+    "last_hits": {
+     "n": 17,
+     "median": 166,
+     "p25": 138.0,
+     "p75": 208.0
+    },
+    "deaths": {
+     "n": 17,
+     "median": 4,
+     "p25": 2.0,
+     "p75": 5.0
+    },
+    "kda_ratio": {
+     "n": 17,
+     "median": 5.75,
+     "p25": 5.071,
+     "p75": 9.75
+    },
+    "duration_min": {
+     "n": 17,
+     "median": 32.783,
+     "p25": 30.833,
+     "p75": 41.683
+    },
+    "denies": {
+     "n": 17,
+     "median": 4,
+     "p25": 3.0,
+     "p75": 5.5
+    },
+    "kills": {
+     "n": 17,
+     "median": 6,
+     "p25": 4.0,
+     "p75": 7.0
+    },
+    "assists": {
+     "n": 17,
+     "median": 18,
+     "p25": 13.5,
+     "p75": 25.0
+    },
+    "hero_damage": {
+     "n": 17,
+     "median": 19028,
+     "p25": 14770.0,
+     "p75": 21732.0
+    },
+    "tower_damage": {
+     "n": 17,
+     "median": 2977,
+     "p25": 2394.5,
+     "p75": 4861.5
+    },
+    "hero_healing": {
+     "n": 17,
+     "median": 1893,
+     "p25": 62.5,
+     "p75": 4435.5
+    },
+    "level": {
+     "n": 17,
+     "median": 21,
+     "p25": 17.0,
+     "p75": 24.0
+    }
+   },
+   "losses_only": {
+    "gold_per_min": {
+     "n": 8,
+     "median": 415.5,
+     "p25": 349.0,
+     "p75": 490.25
+    },
+    "xp_per_min": {
+     "n": 8,
+     "median": 572.5,
+     "p25": 488.5,
+     "p75": 625.0
+    },
+    "last_hits": {
+     "n": 8,
+     "median": 183.5,
+     "p25": 128.75,
+     "p75": 211.75
+    },
+    "deaths": {
+     "n": 8,
+     "median": 6.0,
+     "p25": 5.25,
+     "p75": 8.75
+    },
+    "kda_ratio": {
+     "n": 8,
+     "median": 2.533,
+     "p25": 1.146,
+     "p75": 3.292
+    },
+    "duration_min": {
+     "n": 8,
+     "median": 34.708,
+     "p25": 31.492,
+     "p75": 38.188
+    },
+    "denies": {
+     "n": 8,
+     "median": 6.0,
+     "p25": 3.25,
+     "p75": 8.75
+    },
+    "kills": {
+     "n": 8,
+     "median": 3.0,
+     "p25": 0.5,
+     "p75": 5.5
+    },
+    "assists": {
+     "n": 8,
+     "median": 9.0,
+     "p25": 7.25,
+     "p75": 17.5
+    },
+    "hero_damage": {
+     "n": 8,
+     "median": 16808.0,
+     "p25": 14482.5,
+     "p75": 19723.5
+    },
+    "tower_damage": {
+     "n": 8,
+     "median": 200.0,
+     "p25": 19.25,
+     "p75": 668.0
+    },
+    "hero_healing": {
+     "n": 8,
+     "median": 1585.5,
+     "p25": 121.75,
+     "p75": 1746.75
+    },
+    "level": {
+     "n": 8,
+     "median": 18.5,
+     "p25": 17.25,
+     "p75": 19.75
+    }
+   },
+   "split_note": null
+  },
+  "30": {
+   "hero_id": 30,
+   "hero_name": "Witch Doctor",
+   "games": 1,
+   "wins": 0,
+   "winrate": 0.0,
+   "all": {
+    "gold_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "wins_only": {
+    "gold_per_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "losses_only": {
+    "gold_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "split_note": "样本不足"
+  },
+  "31": {
+   "hero_id": 31,
+   "hero_name": "Lich",
+   "games": 2,
+   "wins": 0,
+   "winrate": 0.0,
+   "all": {
+    "gold_per_min": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "wins_only": {
+    "gold_per_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "losses_only": {
+    "gold_per_min": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "split_note": "样本不足"
+  },
+  "38": {
+   "hero_id": 38,
+   "hero_name": "Beastmaster",
+   "games": 7,
+   "wins": 3,
+   "winrate": 0.429,
+   "all": {
+    "gold_per_min": {
+     "n": 7,
+     "median": 518,
+     "p25": 439.0,
+     "p75": 607.0
+    },
+    "xp_per_min": {
+     "n": 7,
+     "median": 719,
+     "p25": 617.0,
+     "p75": 766.0
+    },
+    "last_hits": {
+     "n": 7,
+     "median": 251,
+     "p25": 202.0,
+     "p75": 293.0
+    },
+    "deaths": {
+     "n": 7,
+     "median": 8,
+     "p25": 5.0,
+     "p75": 10.0
+    },
+    "kda_ratio": {
+     "n": 7,
+     "median": 2.375,
+     "p25": 1.4,
+     "p75": 3.25
+    },
+    "duration_min": {
+     "n": 7,
+     "median": 41.617,
+     "p25": 37.783,
+     "p75": 43.033
+    },
+    "denies": {
+     "n": 7,
+     "median": 7,
+     "p25": 6.0,
+     "p75": 12.0
+    },
+    "kills": {
+     "n": 7,
+     "median": 8,
+     "p25": 4.0,
+     "p75": 10.0
+    },
+    "assists": {
+     "n": 7,
+     "median": 11,
+     "p25": 9.0,
+     "p75": 11.0
+    },
+    "hero_damage": {
+     "n": 7,
+     "median": 21387,
+     "p25": 16275.0,
+     "p75": 26775.0
+    },
+    "tower_damage": {
+     "n": 7,
+     "median": 3986,
+     "p25": 2576.0,
+     "p75": 4040.0
+    },
+    "hero_healing": {
+     "n": 7,
+     "median": 0,
+     "p25": 0.0,
+     "p75": 0.0
+    },
+    "level": {
+     "n": 7,
+     "median": 23,
+     "p25": 20.0,
+     "p75": 25.0
+    }
+   },
+   "wins_only": {
+    "gold_per_min": {
+     "n": 3,
+     "median": 607,
+     "p25": 530.0,
+     "p75": 654.0
+    },
+    "xp_per_min": {
+     "n": 3,
+     "median": 766,
+     "p25": 647.0,
+     "p75": 1006.0
+    },
+    "last_hits": {
+     "n": 3,
+     "median": 279,
+     "p25": 251.0,
+     "p75": 293.0
+    },
+    "deaths": {
+     "n": 3,
+     "median": 8,
+     "p25": 4.0,
+     "p75": 8.0
+    },
+    "kda_ratio": {
+     "n": 3,
+     "median": 3.25,
+     "p25": 2.375,
+     "p75": 5.75
+    },
+    "duration_min": {
+     "n": 3,
+     "median": 41.617,
+     "p25": 37.783,
+     "p75": 42.433
+    },
+    "denies": {
+     "n": 3,
+     "median": 10,
+     "p25": 7.0,
+     "p75": 14.0
+    },
+    "kills": {
+     "n": 3,
+     "median": 10,
+     "p25": 8.0,
+     "p75": 12.0
+    },
+    "assists": {
+     "n": 3,
+     "median": 11,
+     "p25": 11.0,
+     "p75": 16.0
+    },
+    "hero_damage": {
+     "n": 3,
+     "median": 22719,
+     "p25": 19573.0,
+     "p75": 32759.0
+    },
+    "tower_damage": {
+     "n": 3,
+     "median": 3986,
+     "p25": 3097.0,
+     "p75": 4037.0
+    },
+    "hero_healing": {
+     "n": 3,
+     "median": 0,
+     "p25": 0.0,
+     "p75": 0.0
+    },
+    "level": {
+     "n": 3,
+     "median": 24,
+     "p25": 22.0,
+     "p75": 25.0
+    }
+   },
+   "losses_only": {
+    "gold_per_min": {
+     "n": 4,
+     "median": 471.5,
+     "p25": 403.75,
+     "p75": 514.5
+    },
+    "xp_per_min": {
+     "n": 4,
+     "median": 668.0,
+     "p25": 496.25,
+     "p75": 725.0
+    },
+    "last_hits": {
+     "n": 4,
+     "median": 223.5,
+     "p25": 200.5,
+     "p75": 306.5
+    },
+    "deaths": {
+     "n": 4,
+     "median": 9.5,
+     "p25": 6.0,
+     "p75": 12.25
+    },
+    "kda_ratio": {
+     "n": 4,
+     "median": 1.867,
+     "p25": 1.042,
+     "p75": 2.533
+    },
+    "duration_min": {
+     "n": 4,
+     "median": 42.1,
+     "p25": 38.242,
+     "p75": 55.658
+    },
+    "denies": {
+     "n": 4,
+     "median": 6.5,
+     "p25": 5.25,
+     "p75": 10.75
+    },
+    "kills": {
+     "n": 4,
+     "median": 5.0,
+     "p25": 3.25,
+     "p75": 9.0
+    },
+    "assists": {
+     "n": 4,
+     "median": 9.5,
+     "p25": 7.5,
+     "p75": 10.75
+    },
+    "hero_damage": {
+     "n": 4,
+     "median": 18831.0,
+     "p25": 15285.0,
+     "p75": 25428.0
+    },
+    "tower_damage": {
+     "n": 4,
+     "median": 3308.0,
+     "p25": 752.75,
+     "p75": 8114.0
+    },
+    "hero_healing": {
+     "n": 4,
+     "median": 0.0,
+     "p25": 0.0,
+     "p75": 0.0
+    },
+    "level": {
+     "n": 4,
+     "median": 21.5,
+     "p25": 19.25,
+     "p75": 25.25
+    }
+   },
+   "split_note": null
+  },
+  "40": {
+   "hero_id": 40,
+   "hero_name": "Venomancer",
+   "games": 1,
+   "wins": 0,
+   "winrate": 0.0,
+   "all": {
+    "gold_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "wins_only": {
+    "gold_per_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "losses_only": {
+    "gold_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "split_note": "样本不足"
+  },
+  "42": {
+   "hero_id": 42,
+   "hero_name": "Wraith King",
+   "games": 2,
+   "wins": 0,
+   "winrate": 0.0,
+   "all": {
+    "gold_per_min": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "wins_only": {
+    "gold_per_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "losses_only": {
+    "gold_per_min": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "split_note": "样本不足"
+  },
+  "53": {
+   "hero_id": 53,
+   "hero_name": "Nature's Prophet",
+   "games": 1,
+   "wins": 0,
+   "winrate": 0.0,
+   "all": {
+    "gold_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "wins_only": {
+    "gold_per_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "losses_only": {
+    "gold_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "split_note": "样本不足"
+  },
+  "57": {
+   "hero_id": 57,
+   "hero_name": "Omniknight",
+   "games": 16,
+   "wins": 14,
+   "winrate": 0.875,
+   "all": {
+    "gold_per_min": {
+     "n": 16,
+     "median": 497.0,
+     "p25": 447.25,
+     "p75": 528.25
+    },
+    "xp_per_min": {
+     "n": 16,
+     "median": 621.0,
+     "p25": 522.75,
+     "p75": 706.75
+    },
+    "last_hits": {
+     "n": 16,
+     "median": 158.5,
+     "p25": 127.5,
+     "p75": 173.0
+    },
+    "deaths": {
+     "n": 16,
+     "median": 6.0,
+     "p25": 3.0,
+     "p75": 7.75
+    },
+    "kda_ratio": {
+     "n": 16,
+     "median": 4.65,
+     "p25": 2.464,
+     "p75": 6.542
+    },
+    "duration_min": {
+     "n": 16,
+     "median": 39.783,
+     "p25": 30.121,
+     "p75": 41.275
+    },
+    "denies": {
+     "n": 16,
+     "median": 7.5,
+     "p25": 4.5,
+     "p75": 12.5
+    },
+    "kills": {
+     "n": 16,
+     "median": 8.0,
+     "p25": 4.0,
+     "p75": 11.5
+    },
+    "assists": {
+     "n": 16,
+     "median": 11.5,
+     "p25": 10.0,
+     "p75": 17.5
+    },
+    "hero_damage": {
+     "n": 16,
+     "median": 21326.0,
+     "p25": 16490.75,
+     "p75": 29678.25
+    },
+    "tower_damage": {
+     "n": 16,
+     "median": 2738.0,
+     "p25": 730.25,
+     "p75": 3201.75
+    },
+    "hero_healing": {
+     "n": 16,
+     "median": 2345.5,
+     "p25": 971.75,
+     "p75": 3579.25
+    },
+    "level": {
+     "n": 16,
+     "median": 20.5,
+     "p25": 17.0,
+     "p75": 22.75
+    }
+   },
+   "wins_only": {
+    "gold_per_min": {
+     "n": 14,
+     "median": 502.0,
+     "p25": 473.5,
+     "p75": 537.0
+    },
+    "xp_per_min": {
+     "n": 14,
+     "median": 629.0,
+     "p25": 554.25,
+     "p75": 711.25
+    },
+    "last_hits": {
+     "n": 14,
+     "median": 159.5,
+     "p25": 126.25,
+     "p75": 177.5
+    },
+    "deaths": {
+     "n": 14,
+     "median": 5.5,
+     "p25": 2.75,
+     "p75": 6.25
+    },
+    "kda_ratio": {
+     "n": 14,
+     "median": 5.15,
+     "p25": 3.125,
+     "p75": 6.667
+    },
+    "duration_min": {
+     "n": 14,
+     "median": 39.783,
+     "p25": 28.583,
+     "p75": 41.567
+    },
+    "denies": {
+     "n": 14,
+     "median": 7.5,
+     "p25": 4.0,
+     "p75": 13.0
+    },
+    "kills": {
+     "n": 14,
+     "median": 8.5,
+     "p25": 5.25,
+     "p75": 12.25
+    },
+    "assists": {
+     "n": 14,
+     "median": 12.0,
+     "p25": 10.75,
+     "p75": 18.5
+    },
+    "hero_damage": {
+     "n": 14,
+     "median": 23496.5,
+     "p25": 15314.75,
+     "p75": 30454.25
+    },
+    "tower_damage": {
+     "n": 14,
+     "median": 2805.5,
+     "p25": 1178.0,
+     "p75": 3418.5
+    },
+    "hero_healing": {
+     "n": 14,
+     "median": 3020.0,
+     "p25": 1180.0,
+     "p75": 3596.75
+    },
+    "level": {
+     "n": 14,
+     "median": 20.5,
+     "p25": 17.0,
+     "p75": 23.0
+    }
+   },
+   "losses_only": {
+    "gold_per_min": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "split_note": "样本不足"
+  },
+  "64": {
+   "hero_id": 64,
+   "hero_name": "Jakiro",
+   "games": 2,
+   "wins": 2,
+   "winrate": 1.0,
+   "all": {
+    "gold_per_min": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "wins_only": {
+    "gold_per_min": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "losses_only": {
+    "gold_per_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "split_note": "样本不足"
+  },
+  "65": {
+   "hero_id": 65,
+   "hero_name": "Batrider",
+   "games": 3,
+   "wins": 2,
+   "winrate": 0.667,
+   "all": {
+    "gold_per_min": {
+     "n": 3,
+     "median": 542,
+     "p25": 473.0,
+     "p75": 543.0
+    },
+    "xp_per_min": {
+     "n": 3,
+     "median": 777,
+     "p25": 698.0,
+     "p75": 806.0
+    },
+    "last_hits": {
+     "n": 3,
+     "median": 170,
+     "p25": 148.0,
+     "p75": 248.0
+    },
+    "deaths": {
+     "n": 3,
+     "median": 7,
+     "p25": 4.0,
+     "p75": 8.0
+    },
+    "kda_ratio": {
+     "n": 3,
+     "median": 4.429,
+     "p25": 2.25,
+     "p75": 8.0
+    },
+    "duration_min": {
+     "n": 3,
+     "median": 41.033,
+     "p25": 36.383,
+     "p75": 42.867
+    },
+    "denies": {
+     "n": 3,
+     "median": 3,
+     "p25": 2.0,
+     "p75": 7.0
+    },
+    "kills": {
+     "n": 3,
+     "median": 13,
+     "p25": 6.0,
+     "p75": 15.0
+    },
+    "assists": {
+     "n": 3,
+     "median": 17,
+     "p25": 12.0,
+     "p75": 18.0
+    },
+    "hero_damage": {
+     "n": 3,
+     "median": 29048,
+     "p25": 28546.0,
+     "p75": 38416.0
+    },
+    "tower_damage": {
+     "n": 3,
+     "median": 4294,
+     "p25": 368.0,
+     "p75": 7691.0
+    },
+    "hero_healing": {
+     "n": 3,
+     "median": 0,
+     "p25": 0.0,
+     "p75": 0.0
+    },
+    "level": {
+     "n": 3,
+     "median": 24,
+     "p25": 21.0,
+     "p75": 24.0
+    }
+   },
+   "wins_only": {
+    "gold_per_min": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "losses_only": {
+    "gold_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "split_note": "样本不足"
+  },
+  "7": {
+   "hero_id": 7,
+   "hero_name": "Earthshaker",
+   "games": 1,
+   "wins": 1,
+   "winrate": 1.0,
+   "all": {
+    "gold_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "wins_only": {
+    "gold_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "losses_only": {
+    "gold_per_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "split_note": "样本不足"
+  },
+  "75": {
+   "hero_id": 75,
+   "hero_name": "Silencer",
+   "games": 7,
+   "wins": 6,
+   "winrate": 0.857,
+   "all": {
+    "gold_per_min": {
+     "n": 7,
+     "median": 373,
+     "p25": 327.0,
+     "p75": 387.0
+    },
+    "xp_per_min": {
+     "n": 7,
+     "median": 467,
+     "p25": 413.0,
+     "p75": 574.0
+    },
+    "last_hits": {
+     "n": 7,
+     "median": 38,
+     "p25": 27.0,
+     "p75": 60.0
+    },
+    "deaths": {
+     "n": 7,
+     "median": 6,
+     "p25": 3.0,
+     "p75": 10.0
+    },
+    "kda_ratio": {
+     "n": 7,
+     "median": 4.667,
+     "p25": 2.25,
+     "p75": 10.667
+    },
+    "duration_min": {
+     "n": 7,
+     "median": 29.383,
+     "p25": 28.05,
+     "p75": 35.983
+    },
+    "denies": {
+     "n": 7,
+     "median": 1,
+     "p25": 0.0,
+     "p75": 2.0
+    },
+    "kills": {
+     "n": 7,
+     "median": 5,
+     "p25": 4.0,
+     "p75": 5.0
+    },
+    "assists": {
+     "n": 7,
+     "median": 21,
+     "p25": 13.0,
+     "p75": 27.0
+    },
+    "hero_damage": {
+     "n": 7,
+     "median": 12743,
+     "p25": 12534.0,
+     "p75": 19665.0
+    },
+    "tower_damage": {
+     "n": 7,
+     "median": 82,
+     "p25": 0.0,
+     "p75": 557.0
+    },
+    "hero_healing": {
+     "n": 7,
+     "median": 0,
+     "p25": 0.0,
+     "p75": 186.0
+    },
+    "level": {
+     "n": 7,
+     "median": 16,
+     "p25": 14.0,
+     "p75": 19.0
+    }
+   },
+   "wins_only": {
+    "gold_per_min": {
+     "n": 6,
+     "median": 377.0,
+     "p25": 344.25,
+     "p75": 388.25
+    },
+    "xp_per_min": {
+     "n": 6,
+     "median": 513.5,
+     "p25": 449.0,
+     "p75": 597.5
+    },
+    "last_hits": {
+     "n": 6,
+     "median": 41.0,
+     "p25": 33.75,
+     "p75": 66.0
+    },
+    "deaths": {
+     "n": 6,
+     "median": 5.0,
+     "p25": 2.75,
+     "p75": 8.5
+    },
+    "kda_ratio": {
+     "n": 6,
+     "median": 5.583,
+     "p25": 3.338,
+     "p75": 11.875
+    },
+    "duration_min": {
+     "n": 6,
+     "median": 32.475,
+     "p25": 27.333,
+     "p75": 42.788
+    },
+    "denies": {
+     "n": 6,
+     "median": 1.5,
+     "p25": 0.0,
+     "p75": 2.25
+    },
+    "kills": {
+     "n": 6,
+     "median": 5.0,
+     "p25": 4.75,
+     "p75": 5.75
+    },
+    "assists": {
+     "n": 6,
+     "median": 24.0,
+     "p25": 18.25,
+     "p75": 28.25
+    },
+    "hero_damage": {
+     "n": 6,
+     "median": 14431.5,
+     "p25": 11933.5,
+     "p75": 20538.25
+    },
+    "tower_damage": {
+     "n": 6,
+     "median": 287.0,
+     "p25": 21.75,
+     "p75": 741.75
+    },
+    "hero_healing": {
+     "n": 6,
+     "median": 0.0,
+     "p25": 0.0,
+     "p75": 62.5
+    },
+    "level": {
+     "n": 6,
+     "median": 16.5,
+     "p25": 14.75,
+     "p75": 20.75
+    }
+   },
+   "losses_only": {
+    "gold_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "split_note": "样本不足"
+  },
+  "77": {
+   "hero_id": 77,
+   "hero_name": "Lycan",
+   "games": 2,
+   "wins": 1,
+   "winrate": 0.5,
+   "all": {
+    "gold_per_min": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 2,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "wins_only": {
+    "gold_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "losses_only": {
+    "gold_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "split_note": "样本不足"
+  },
+  "82": {
+   "hero_id": 82,
+   "hero_name": "Meepo",
+   "games": 15,
+   "wins": 7,
+   "winrate": 0.467,
+   "all": {
+    "gold_per_min": {
+     "n": 15,
+     "median": 594,
+     "p25": 502.0,
+     "p75": 639.0
+    },
+    "xp_per_min": {
+     "n": 15,
+     "median": 820,
+     "p25": 768.0,
+     "p75": 1035.0
+    },
+    "last_hits": {
+     "n": 15,
+     "median": 295,
+     "p25": 236.0,
+     "p75": 422.0
+    },
+    "deaths": {
+     "n": 15,
+     "median": 8,
+     "p25": 6.0,
+     "p75": 10.0
+    },
+    "kda_ratio": {
+     "n": 15,
+     "median": 2.25,
+     "p25": 1.333,
+     "p75": 3.167
+    },
+    "duration_min": {
+     "n": 15,
+     "median": 40.4,
+     "p25": 36.517,
+     "p75": 52.417
+    },
+    "denies": {
+     "n": 15,
+     "median": 9,
+     "p25": 6.0,
+     "p75": 13.0
+    },
+    "kills": {
+     "n": 15,
+     "median": 7,
+     "p25": 5.0,
+     "p75": 11.0
+    },
+    "assists": {
+     "n": 15,
+     "median": 7,
+     "p25": 5.0,
+     "p75": 11.0
+    },
+    "hero_damage": {
+     "n": 15,
+     "median": 25162,
+     "p25": 15454.0,
+     "p75": 33229.0
+    },
+    "tower_damage": {
+     "n": 15,
+     "median": 7150,
+     "p25": 1161.0,
+     "p75": 10804.0
+    },
+    "hero_healing": {
+     "n": 15,
+     "median": 0,
+     "p25": 0.0,
+     "p75": 0.0
+    },
+    "level": {
+     "n": 15,
+     "median": 25,
+     "p25": 22.0,
+     "p75": 28.0
+    }
+   },
+   "wins_only": {
+    "gold_per_min": {
+     "n": 7,
+     "median": 622,
+     "p25": 576.0,
+     "p75": 655.0
+    },
+    "xp_per_min": {
+     "n": 7,
+     "median": 951,
+     "p25": 803.0,
+     "p75": 1035.0
+    },
+    "last_hits": {
+     "n": 7,
+     "median": 295,
+     "p25": 240.0,
+     "p75": 422.0
+    },
+    "deaths": {
+     "n": 7,
+     "median": 8,
+     "p25": 2.0,
+     "p75": 9.0
+    },
+    "kda_ratio": {
+     "n": 7,
+     "median": 2.875,
+     "p25": 2.083,
+     "p75": 4.5
+    },
+    "duration_min": {
+     "n": 7,
+     "median": 39.95,
+     "p25": 35.417,
+     "p75": 54.867
+    },
+    "denies": {
+     "n": 7,
+     "median": 10,
+     "p25": 6.0,
+     "p75": 13.0
+    },
+    "kills": {
+     "n": 7,
+     "median": 7,
+     "p25": 6.0,
+     "p75": 11.0
+    },
+    "assists": {
+     "n": 7,
+     "median": 11,
+     "p25": 7.0,
+     "p75": 16.0
+    },
+    "hero_damage": {
+     "n": 7,
+     "median": 25381,
+     "p25": 13377.0,
+     "p75": 33066.0
+    },
+    "tower_damage": {
+     "n": 7,
+     "median": 10804,
+     "p25": 7150.0,
+     "p75": 11152.0
+    },
+    "hero_healing": {
+     "n": 7,
+     "median": 0,
+     "p25": 0.0,
+     "p75": 0.0
+    },
+    "level": {
+     "n": 7,
+     "median": 25,
+     "p25": 24.0,
+     "p75": 29.0
+    }
+   },
+   "losses_only": {
+    "gold_per_min": {
+     "n": 8,
+     "median": 545.0,
+     "p25": 418.75,
+     "p75": 616.0
+    },
+    "xp_per_min": {
+     "n": 8,
+     "median": 794.0,
+     "p25": 675.75,
+     "p75": 1013.0
+    },
+    "last_hits": {
+     "n": 8,
+     "median": 294.5,
+     "p25": 200.5,
+     "p75": 411.75
+    },
+    "deaths": {
+     "n": 8,
+     "median": 9.0,
+     "p25": 7.0,
+     "p75": 11.5
+    },
+    "kda_ratio": {
+     "n": 8,
+     "median": 1.517,
+     "p25": 1.122,
+     "p75": 2.982
+    },
+    "duration_min": {
+     "n": 8,
+     "median": 42.633,
+     "p25": 37.421,
+     "p75": 52.233
+    },
+    "denies": {
+     "n": 8,
+     "median": 8.0,
+     "p25": 6.25,
+     "p75": 12.75
+    },
+    "kills": {
+     "n": 8,
+     "median": 9.0,
+     "p25": 4.25,
+     "p75": 13.0
+    },
+    "assists": {
+     "n": 8,
+     "median": 6.5,
+     "p25": 3.5,
+     "p75": 10.0
+    },
+    "hero_damage": {
+     "n": 8,
+     "median": 25106.0,
+     "p25": 17282.75,
+     "p75": 46490.0
+    },
+    "tower_damage": {
+     "n": 8,
+     "median": 1339.5,
+     "p25": 233.5,
+     "p75": 9207.5
+    },
+    "hero_healing": {
+     "n": 8,
+     "median": 0.0,
+     "p25": 0.0,
+     "p75": 0.0
+    },
+    "level": {
+     "n": 8,
+     "median": 24.5,
+     "p25": 21.25,
+     "p75": 27.75
+    }
+   },
+   "split_note": null
+  },
+  "85": {
+   "hero_id": 85,
+   "hero_name": "Undying",
+   "games": 20,
+   "wins": 14,
+   "winrate": 0.7,
+   "all": {
+    "gold_per_min": {
+     "n": 20,
+     "median": 490.0,
+     "p25": 451.0,
+     "p75": 542.25
+    },
+    "xp_per_min": {
+     "n": 20,
+     "median": 681.0,
+     "p25": 615.75,
+     "p75": 732.75
+    },
+    "last_hits": {
+     "n": 20,
+     "median": 191.0,
+     "p25": 150.5,
+     "p75": 219.0
+    },
+    "deaths": {
+     "n": 20,
+     "median": 7.5,
+     "p25": 2.25,
+     "p75": 10.0
+    },
+    "kda_ratio": {
+     "n": 20,
+     "median": 4.372,
+     "p25": 2.602,
+     "p75": 11.167
+    },
+    "duration_min": {
+     "n": 20,
+     "median": 40.825,
+     "p25": 33.763,
+     "p75": 46.65
+    },
+    "denies": {
+     "n": 20,
+     "median": 5.0,
+     "p25": 3.25,
+     "p75": 10.0
+    },
+    "kills": {
+     "n": 20,
+     "median": 7.0,
+     "p25": 6.0,
+     "p75": 9.75
+    },
+    "assists": {
+     "n": 20,
+     "median": 19.5,
+     "p25": 16.5,
+     "p75": 25.0
+    },
+    "hero_damage": {
+     "n": 20,
+     "median": 19621.5,
+     "p25": 10955.75,
+     "p75": 27573.0
+    },
+    "tower_damage": {
+     "n": 20,
+     "median": 1823.5,
+     "p25": 407.75,
+     "p75": 4808.25
+    },
+    "hero_healing": {
+     "n": 20,
+     "median": 2328.0,
+     "p25": 1393.5,
+     "p75": 5487.25
+    },
+    "level": {
+     "n": 20,
+     "median": 22.0,
+     "p25": 20.0,
+     "p75": 24.75
+    }
+   },
+   "wins_only": {
+    "gold_per_min": {
+     "n": 14,
+     "median": 528.5,
+     "p25": 468.75,
+     "p75": 562.75
+    },
+    "xp_per_min": {
+     "n": 14,
+     "median": 697.5,
+     "p25": 621.25,
+     "p75": 747.25
+    },
+    "last_hits": {
+     "n": 14,
+     "median": 188.0,
+     "p25": 152.5,
+     "p75": 217.0
+    },
+    "deaths": {
+     "n": 14,
+     "median": 3.5,
+     "p25": 1.75,
+     "p75": 9.25
+    },
+    "kda_ratio": {
+     "n": 14,
+     "median": 7.125,
+     "p25": 4.287,
+     "p75": 18.25
+    },
+    "duration_min": {
+     "n": 14,
+     "median": 37.533,
+     "p25": 33.25,
+     "p75": 44.558
+    },
+    "denies": {
+     "n": 14,
+     "median": 5.5,
+     "p25": 3.75,
+     "p75": 10.25
+    },
+    "kills": {
+     "n": 14,
+     "median": 8.0,
+     "p25": 6.0,
+     "p75": 11.5
+    },
+    "assists": {
+     "n": 14,
+     "median": 20.5,
+     "p25": 18.0,
+     "p75": 26.5
+    },
+    "hero_damage": {
+     "n": 14,
+     "median": 19196.5,
+     "p25": 10647.0,
+     "p75": 26512.75
+    },
+    "tower_damage": {
+     "n": 14,
+     "median": 3023.0,
+     "p25": 1430.5,
+     "p75": 4945.25
+    },
+    "hero_healing": {
+     "n": 14,
+     "median": 3664.0,
+     "p25": 1718.25,
+     "p75": 5599.25
+    },
+    "level": {
+     "n": 14,
+     "median": 21.5,
+     "p25": 19.75,
+     "p75": 24.5
+    }
+   },
+   "losses_only": {
+    "gold_per_min": {
+     "n": 6,
+     "median": 458.0,
+     "p25": 378.5,
+     "p75": 472.75
+    },
+    "xp_per_min": {
+     "n": 6,
+     "median": 654.5,
+     "p25": 541.0,
+     "p75": 703.75
+    },
+    "last_hits": {
+     "n": 6,
+     "median": 196.0,
+     "p25": 122.75,
+     "p75": 242.25
+    },
+    "deaths": {
+     "n": 6,
+     "median": 9.5,
+     "p25": 7.75,
+     "p75": 11.75
+    },
+    "kda_ratio": {
+     "n": 6,
+     "median": 2.027,
+     "p25": 1.683,
+     "p75": 3.11
+    },
+    "duration_min": {
+     "n": 6,
+     "median": 45.333,
+     "p25": 38.179,
+     "p75": 52.7
+    },
+    "denies": {
+     "n": 6,
+     "median": 4.5,
+     "p25": 0.0,
+     "p75": 8.5
+    },
+    "kills": {
+     "n": 6,
+     "median": 6.0,
+     "p25": 4.25,
+     "p75": 7.0
+    },
+    "assists": {
+     "n": 6,
+     "median": 16.5,
+     "p25": 10.0,
+     "p75": 22.0
+    },
+    "hero_damage": {
+     "n": 6,
+     "median": 24178.5,
+     "p25": 13543.75,
+     "p75": 29761.75
+    },
+    "tower_damage": {
+     "n": 6,
+     "median": 368.5,
+     "p25": 15.75,
+     "p75": 806.5
+    },
+    "hero_healing": {
+     "n": 6,
+     "median": 1574.5,
+     "p25": 732.0,
+     "p75": 3042.75
+    },
+    "level": {
+     "n": 6,
+     "median": 22.5,
+     "p25": 19.25,
+     "p75": 25.5
+    }
+   },
+   "split_note": null
+  },
+  "87": {
+   "hero_id": 87,
+   "hero_name": "Disruptor",
+   "games": 1,
+   "wins": 1,
+   "winrate": 1.0,
+   "all": {
+    "gold_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "wins_only": {
+    "gold_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "losses_only": {
+    "gold_per_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "split_note": "样本不足"
+  },
+  "94": {
+   "hero_id": 94,
+   "hero_name": "Medusa",
+   "games": 1,
+   "wins": 0,
+   "winrate": 0.0,
+   "all": {
+    "gold_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "wins_only": {
+    "gold_per_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "losses_only": {
+    "gold_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "split_note": "样本不足"
+  },
+  "96": {
+   "hero_id": 96,
+   "hero_name": "Centaur Warrunner",
+   "games": 1,
+   "wins": 1,
+   "winrate": 1.0,
+   "all": {
+    "gold_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "wins_only": {
+    "gold_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "losses_only": {
+    "gold_per_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "split_note": "样本不足"
+  },
+  "97": {
+   "hero_id": 97,
+   "hero_name": "Magnus",
+   "games": 9,
+   "wins": 4,
+   "winrate": 0.444,
+   "all": {
+    "gold_per_min": {
+     "n": 9,
+     "median": 459,
+     "p25": 332.0,
+     "p75": 529.0
+    },
+    "xp_per_min": {
+     "n": 9,
+     "median": 642,
+     "p25": 462.0,
+     "p75": 836.0
+    },
+    "last_hits": {
+     "n": 9,
+     "median": 192,
+     "p25": 99.5,
+     "p75": 246.5
+    },
+    "deaths": {
+     "n": 9,
+     "median": 6,
+     "p25": 4.0,
+     "p75": 8.5
+    },
+    "kda_ratio": {
+     "n": 9,
+     "median": 3.0,
+     "p25": 2.583,
+     "p75": 5.875
+    },
+    "duration_min": {
+     "n": 9,
+     "median": 41.533,
+     "p25": 30.833,
+     "p75": 46.0
+    },
+    "denies": {
+     "n": 9,
+     "median": 7,
+     "p25": 1.0,
+     "p75": 14.5
+    },
+    "kills": {
+     "n": 9,
+     "median": 5,
+     "p25": 2.5,
+     "p75": 6.5
+    },
+    "assists": {
+     "n": 9,
+     "median": 16,
+     "p25": 12.5,
+     "p75": 23.5
+    },
+    "hero_damage": {
+     "n": 9,
+     "median": 18795,
+     "p25": 12271.0,
+     "p75": 25440.0
+    },
+    "tower_damage": {
+     "n": 9,
+     "median": 350,
+     "p25": 137.0,
+     "p75": 3484.5
+    },
+    "hero_healing": {
+     "n": 9,
+     "median": 0,
+     "p25": 0.0,
+     "p75": 0.0
+    },
+    "level": {
+     "n": 9,
+     "median": 21,
+     "p25": 16.5,
+     "p75": 25.5
+    }
+   },
+   "wins_only": {
+    "gold_per_min": {
+     "n": 4,
+     "median": 522.0,
+     "p25": 355.25,
+     "p75": 561.25
+    },
+    "xp_per_min": {
+     "n": 4,
+     "median": 741.0,
+     "p25": 520.5,
+     "p75": 878.25
+    },
+    "last_hits": {
+     "n": 4,
+     "median": 216.5,
+     "p25": 88.5,
+     "p75": 252.25
+    },
+    "deaths": {
+     "n": 4,
+     "median": 5.0,
+     "p25": 4.0,
+     "p75": 8.25
+    },
+    "kda_ratio": {
+     "n": 4,
+     "median": 4.542,
+     "p25": 2.708,
+     "p75": 6.875
+    },
+    "duration_min": {
+     "n": 4,
+     "median": 40.517,
+     "p25": 31.342,
+     "p75": 45.342
+    },
+    "denies": {
+     "n": 4,
+     "median": 9.0,
+     "p25": 0.5,
+     "p75": 18.25
+    },
+    "kills": {
+     "n": 4,
+     "median": 5.5,
+     "p25": 2.75,
+     "p75": 6.75
+    },
+    "assists": {
+     "n": 4,
+     "median": 19.5,
+     "p25": 14.0,
+     "p75": 24.25
+    },
+    "hero_damage": {
+     "n": 4,
+     "median": 23237.0,
+     "p25": 14445.5,
+     "p75": 26223.5
+    },
+    "tower_damage": {
+     "n": 4,
+     "median": 3484.5,
+     "p25": 587.0,
+     "p75": 6428.5
+    },
+    "hero_healing": {
+     "n": 4,
+     "median": 0.0,
+     "p25": 0.0,
+     "p75": 0.0
+    },
+    "level": {
+     "n": 4,
+     "median": 23.0,
+     "p25": 16.5,
+     "p75": 25.75
+    }
+   },
+   "losses_only": {
+    "gold_per_min": {
+     "n": 5,
+     "median": 379,
+     "p25": 327.0,
+     "p75": 488.0
+    },
+    "xp_per_min": {
+     "n": 5,
+     "median": 541,
+     "p25": 429.5,
+     "p75": 743.0
+    },
+    "last_hits": {
+     "n": 5,
+     "median": 172,
+     "p25": 99.5,
+     "p75": 275.5
+    },
+    "deaths": {
+     "n": 5,
+     "median": 7,
+     "p25": 4.5,
+     "p75": 10.5
+    },
+    "kda_ratio": {
+     "n": 5,
+     "median": 2.857,
+     "p25": 2.271,
+     "p75": 4.5
+    },
+    "duration_min": {
+     "n": 5,
+     "median": 41.533,
+     "p25": 30.117,
+     "p75": 54.85
+    },
+    "denies": {
+     "n": 5,
+     "median": 7,
+     "p25": 1.0,
+     "p75": 11.0
+    },
+    "kills": {
+     "n": 5,
+     "median": 4,
+     "p25": 2.5,
+     "p75": 7.5
+    },
+    "assists": {
+     "n": 5,
+     "median": 14,
+     "p25": 12.0,
+     "p75": 23.0
+    },
+    "hero_damage": {
+     "n": 5,
+     "median": 16450,
+     "p25": 12271.0,
+     "p75": 25497.5
+    },
+    "tower_damage": {
+     "n": 5,
+     "median": 168,
+     "p25": 53.0,
+     "p75": 397.5
+    },
+    "hero_healing": {
+     "n": 5,
+     "median": 0,
+     "p25": 0.0,
+     "p75": 62.5
+    },
+    "level": {
+     "n": 5,
+     "median": 18,
+     "p25": 16.5,
+     "p75": 24.5
+    }
+   },
+   "split_note": null
+  },
+  "99": {
+   "hero_id": 99,
+   "hero_name": "Bristleback",
+   "games": 1,
+   "wins": 1,
+   "winrate": 1.0,
+   "all": {
+    "gold_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "wins_only": {
+    "gold_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 1,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "losses_only": {
+    "gold_per_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "xp_per_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "last_hits": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "deaths": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kda_ratio": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "duration_min": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "denies": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "kills": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "assists": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_damage": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "tower_damage": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "hero_healing": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    },
+    "level": {
+     "n": 0,
+     "median": null,
+     "p25": null,
+     "p75": null
+    }
+   },
+   "split_note": "样本不足"
+  }
+ }
+}
